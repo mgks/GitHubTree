@@ -1,146 +1,146 @@
 [
   {
-    "repo": "penso/arbor",
+    "repo": "revfactory/webtoon-harness",
     "branch": "main",
+    "language": "HTML",
+    "description": "트렌드 조사부터 세로 스크롤 뷰어 완성까지, 웹툰 한 회차를 27개 AI 에이전트 팀이 만들어내는 Claude Code 하네스"
+  },
+  {
+    "repo": "vector-im/hydrogen-web",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Lightweight matrix client with legacy and mobile browser support"
+  },
+  {
+    "repo": "physx-omni/PhysX-Omni",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "PhysX-Omni: Unified Simulation-Ready Physical 3D Generation for Rigid, Deformable, and Articulated Objects"
+  },
+  {
+    "repo": "elastic/logstash",
+    "branch": "main",
+    "language": "Java",
+    "description": "Logstash - transport and process your logs, events, or other data"
+  },
+  {
+    "repo": "ant-design/ant-design-mobile",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Essential UI blocks for building mobile web apps."
+  },
+  {
+    "repo": "Aircoookie/WLED",
+    "branch": "main",
+    "language": "C++",
+    "description": "Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!"
+  },
+  {
+    "repo": "tailwindlabs/headlessui",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS."
+  },
+  {
+    "repo": "Koenkk/zigbee2mqtt",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Zigbee 🐝 to MQTT bridge 🌉, get rid of your proprietary Zigbee bridges 🔨"
+  },
+  {
+    "repo": "Fishaudio/Fish-Speech",
+    "branch": "main",
+    "language": "Python",
+    "description": "SOTA Open Source TTS"
+  },
+  {
+    "repo": "faker-js/faker",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Generate massive amounts of fake data in the browser and node.js"
+  },
+  {
+    "repo": "triggerdotdev/trigger.dev",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Trigger.dev – build and deploy fully‑managed AI agents and workflows"
+  },
+  {
+    "repo": "typicode/json-server",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "Get a full fake REST API with zero coding in less than 30 seconds (seriously)"
+  },
+  {
+    "repo": "airbnb/lottie-ios",
+    "branch": "master",
+    "language": "Swift",
+    "description": "An iOS library to natively render After Effects vector animations"
+  },
+  {
+    "repo": "networkx/networkx",
+    "branch": "main",
+    "language": "Python",
+    "description": "Network Analysis in Python"
+  },
+  {
+    "repo": "ewindmer/polymarket-arbitrage-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket arbitrage trading bot"
+  },
+  {
+    "repo": "gfx-rs/wgpu",
+    "branch": "master",
     "language": "Rust",
-    "description": "Desktop Git worktree manager in Rust (arbor-core + GPUI app)."
+    "description": "A cross-platform, safe, pure-Rust graphics API."
   },
   {
-    "repo": "daimon3332/OutlookRegister",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
+    "repo": "filecoin-project/lotus",
+    "branch": "master",
+    "language": "Go",
+    "description": "Reference implementation of the Filecoin protocol, written in Go"
   },
   {
-    "repo": "sooryathejas/METATRON",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI-powered penetration testing assistant using local LLM on linux (Parrot OS)"
-  },
-  {
-    "repo": "owenlejeune/ArrMatey",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": ""
-  },
-  {
-    "repo": "agenticnotetaking/arscontexta",
+    "repo": "hamelsmu/claude-review-loop",
     "branch": "main",
     "language": "Shell",
-    "description": "Claude Code plugin that generates individualized knowledge systems from conversation. You describe how you think and work, have a conversation and get a complete second brain as markdown files you own."
+    "description": "Claude Code plugin: automated code review loop with Codex"
   },
   {
-    "repo": "jgarzik/apython",
-    "branch": "main",
-    "language": "Assembly",
-    "description": "Accelerated Asm Python"
-  },
-  {
-    "repo": "paperclipai/paperclip",
+    "repo": "Kotlin/kotlinx.coroutines",
     "branch": "master",
-    "language": "TypeScript",
-    "description": "Open-source orchestration for zero-human companies"
+    "language": "Kotlin",
+    "description": "Library support for Kotlin coroutines"
   },
   {
-    "repo": "jshachm/chronoh",
-    "branch": "main",
-    "language": "Rust",
-    "description": "遵循harness原则，长时运行agent任务的框架，集成pi-rs"
-  },
-  {
-    "repo": "eooce/python-ws",
-    "branch": "main",
+    "repo": "PaddlePaddle/PaddleSpeech",
+    "branch": "develop",
     "language": "Python",
-    "description": "build vless / trojan /shadowsocks  proxies on python server,no need core"
+    "description": "Easy-to-use Speech Toolkit including Self-Supervised Learning model, SOTA/Streaming ASR with punctuation, Streaming TTS with text frontend, Speaker Verification System, End-to-End Speech Translation and Keyword Spotting. Won NAACL2022 Best Demo Award."
   },
   {
-    "repo": "geekjourneyx/jina-cli",
-    "branch": "main",
-    "language": "Go",
-    "description": "A lightweight CLI tool wrapping Jina AI Reader API for AI Agents. Fetch and parse any URL into LLM-friendly   formats (Markdown/Text/HTML). Perfect for reading X(Twitter), blogs, and news sites."
-  },
-  {
-    "repo": "vaneenige/monochrome-ui",
+    "repo": "MrFadiAi/openclaw-manager",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Accessible UI component library. Best performance out of the box. HTML first, React supported."
+    "description": "OpenClaw One Click Installer - A desktop manager for OpenClaw"
   },
   {
-    "repo": "bjarneo/cliamp",
-    "branch": "main",
-    "language": "Go",
-    "description": "Terminal Winamp"
-  },
-  {
-    "repo": "Panniantong/Agent-Reach",
+    "repo": "TQZHR/grok2api",
     "branch": "main",
     "language": "Python",
+    "description": "Grok2API (Cloudflare Workers) one-click deploy with auto D1+KV provisioning"
+  },
+  {
+    "repo": "Pickle-Pixel/ApplyPilot",
+    "branch": "main",
+    "language": "Python",
+    "description": "AI agent that applies to jobs for you. Any site. Any form."
+  },
+  {
+    "repo": "RaidOwl/homelab-hub",
+    "branch": "main",
+    "language": "Svelte",
     "description": ""
-  },
-  {
-    "repo": "RightNow-AI/openfang",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Open-source Agent Operating System"
-  },
-  {
-    "repo": "zubair-trabzada/ai-marketing-claude",
-    "branch": "main",
-    "language": "Python",
-    "description": "AI Marketing Suite for Claude Code. 15 marketing skills with parallel subagents — audit any website, generate copy, email sequences, ad campaigns, content calendars, competitive intelligence, and client-ready PDF reports."
-  },
-  {
-    "repo": "Polymarket/polymarket-cli",
-    "branch": "main",
-    "language": "Rust",
-    "description": ""
-  },
-  {
-    "repo": "LearnPrompt/ai-news-radar",
-    "branch": "master",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "mayfer/electrobun-macos-native-blur",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Enable background blur like a native app in Electrobun"
-  },
-  {
-    "repo": "scienceLabwork/Stable-Action",
-    "branch": "main",
-    "language": "Swift",
-    "description": "Samsung Super Steady Horizon Lock - rebuilt for iPhone."
-  },
-  {
-    "repo": "kellyclaudeai/openclaw-deck",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Multi-column chat interface for OpenClaw agents"
-  },
-  {
-    "repo": "buckle42/claude-code-remote",
-    "branch": "master",
-    "language": "Python",
-    "description": "Use Claude Code from your phone — or anywhere — over a secure VPN connection."
-  },
-  {
-    "repo": "HsMirage/CliproxyAccountCleaner",
-    "branch": "main",
-    "language": "Python",
-    "description": "一个用于CLI Proxy API 批量账号管理的工具（暂时只支持codex）：Cliproxy Account Cleaner"
-  },
-  {
-    "repo": "Renforce-Dynamics/MultiModalWBC",
-    "branch": "master",
-    "language": "Python",
-    "description": "MultiModalWBC is a fully open-source, IsaacLab-based framework for multi-modal whole-body control, designed for motion imitation, motion tracking, and task-conditioned control in legged robots. The framework unifies robot proprioceptive states and multi-modal human motion conditions into a consistent interface"
-  },
-  {
-    "repo": "avbiswas/fast-rlm",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Recursive Language Models (https://arxiv.org/abs/2512.24601)"
   }
 ]
