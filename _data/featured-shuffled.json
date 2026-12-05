@@ -1,15 +1,75 @@
 [
   {
-    "repo": "smartcmd/MinecraftConsoles",
+    "repo": "Codelab781/windows-clipboard-sync-manager",
     "branch": "main",
-    "language": "C++",
-    "description": "A certain block game"
+    "language": "C#",
+    "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing."
   },
   {
-    "repo": "Tejashmakwana/astra-chatgpt-hyperframes",
+    "repo": "judithsulfan/trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot bot"
+  },
+  {
+    "repo": "vorssaint/vorssaint-utils",
+    "branch": "main",
+    "language": "Swift",
+    "description": ""
+  },
+  {
+    "repo": "oneclaw/oneclaw",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Reproducible Hyperframes source for a ChatGPT adaptation of Rajmoni’s motion-design reference, with raw assets and verified render."
+    "description": "OneClaw"
+  },
+  {
+    "repo": "EnsignKazekage/Prodigy-Hacks",
+    "branch": "main",
+    "language": "Python",
+    "description": "Prodigymathgamehacking || prodigy hacks || prodigymathgame"
+  },
+  {
+    "repo": "facebookresearch/segment-anything",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "The repository provides code for running inference with the SegmentAnything Model (SAM), links for downloading the trained model checkpoints, and example notebooks that show how to use the model."
+  },
+  {
+    "repo": "shelljs/shelljs",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": ":shell: Portable Unix shell commands for Node.js"
+  },
+  {
+    "repo": "realm/realm-swift",
+    "branch": "master",
+    "language": "Objective-C",
+    "description": "Realm is a mobile database: a replacement for Core Data & SQLite"
+  },
+  {
+    "repo": "google/flax",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "Flax is a neural network library for JAX that is designed for flexibility."
+  },
+  {
+    "repo": "chalk/chalk",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "🖍 Terminal string styling done right"
+  },
+  {
+    "repo": "basionwang-bot/HermesPet",
+    "branch": "main",
+    "language": "Swift",
+    "description": "让 AI 住在你 MacBook 的刘海里 · 零依赖开箱即用 · 多引擎并行的桌面 AI 伴侣（Swift 6 / SwiftUI / macOS 14+）"
+  },
+  {
+    "repo": "devdriveLLM/polymarket-copy-trading-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2 polymarket copy trading bot v2"
   },
   {
     "repo": "nats-io/nats-server",
@@ -18,129 +78,69 @@
     "description": "High-Performance server for NATS.io, the cloud and edge native messaging system."
   },
   {
-    "repo": "kubernetes-sigs/kubespray",
-    "branch": "master",
-    "language": "Jinja",
-    "description": "Deploy a Production Ready Kubernetes Cluster"
+    "repo": "Qwilxy/paralives-release",
+    "branch": "main",
+    "language": "C#",
+    "description": "paralives release date early access steam download pc windows 11 gameplay trailer paramaker life simulation sims alternative free updates system requirements character creator build mode"
   },
   {
-    "repo": "mongodb/mongo",
+    "repo": "pytorch/xla",
     "branch": "master",
     "language": "C++",
-    "description": "The MongoDB Database"
+    "description": "Enabling PyTorch on XLA Devices (e.g. Google TPU)"
   },
   {
-    "repo": "strapi/strapi",
+    "repo": "Multichain-Bot-Lab/polymarket-copy-trading-bot",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first."
-  },
-  {
-    "repo": "PyCQA/flake8",
-    "branch": "main",
-    "language": "Python",
-    "description": "flake8 is a python tool that glues together pycodestyle, pyflakes, mccabe, and third-party plugins to check the style and quality of some python code."
-  },
-  {
-    "repo": "angular/components",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Component infrastructure and Material Design components for Angular"
-  },
-  {
-    "repo": "crossplane/crossplane",
-    "branch": "master",
-    "language": "Go",
-    "description": "The Cloud Native Control Plane"
-  },
-  {
-    "repo": "puppeteer/puppeteer",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "JavaScript API for Chrome and Firefox"
-  },
-  {
-    "repo": "swc-project/swc",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Rust-based platform for the Web"
-  },
-  {
-    "repo": "babel/babel-loader",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "📦 Babel loader for webpack"
-  },
-  {
-    "repo": "webpack-contrib/css-loader",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "CSS Loader"
-  },
-  {
-    "repo": "soloterm/screen",
-    "branch": "main",
-    "language": "PHP",
-    "description": "A terminal renderer written in pure PHP."
-  },
-  {
-    "repo": "curl/curl",
-    "branch": "master",
-    "language": "C",
-    "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, POP3, POP3S, RTMP, RTMPS, RTSP, SCP, SFTP, SMB, SMBS, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features"
-  },
-  {
-    "repo": "blendi-remade/sprite-sheet-creator",
-    "branch": "master",
     "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "mosaxiv/clawlet",
-    "branch": "main",
-    "language": "Go",
-    "description": "Lightweight Personal AI Assistant"
+    "repo": "doctrine/orm",
+    "branch": "3.2.x",
+    "language": "PHP",
+    "description": "Doctrine Object Relational Mapper (ORM)"
   },
   {
-    "repo": "grafana/loki",
-    "branch": "main",
-    "language": "Go",
-    "description": "Like Prometheus, but for logs."
-  },
-  {
-    "repo": "TabbyML/tabby",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Self-hosted AI coding assistant"
-  },
-  {
-    "repo": "first-fluke/oh-my-ag",
+    "repo": "Polymarket-Trading-kit/crypto-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "The Ultimate Multi-Agent Framework for Google Antigravity. Orchestrate 6 specialized agents via Serena Memory. Parallel CLI execution, real-time observability, and zero-config skills."
+    "description": "crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto trading bot crypto"
   },
   {
-    "repo": "iJackUA/awesome-vagrant",
+    "repo": "trinodb/trino",
     "branch": "master",
-    "language": "Other",
-    "description": "A curated list of awesome Vagrant resources, plugins, tutorials and other nice things."
+    "language": "Java",
+    "description": "Official repository of Trino, the distributed SQL query engine for big data, formerly known as PrestoSQL (https://trino.io)"
   },
   {
-    "repo": "jaywcjlove/awesome-mac",
+    "repo": "NVIDIA/apex",
     "branch": "master",
-    "language": "JavaScript",
-    "description": " Now we have become very big, Different from the original idea. Collect premium software in various categories."
+    "language": "Python",
+    "description": "A PyTorch Extension:  Tools for easy mixed precision and distributed training in Pytorch"
   },
   {
-    "repo": "HKUDS/MoChat",
+    "repo": "Ademking/SkillPrompts",
     "branch": "main",
     "language": "TypeScript",
-    "description": "MoChat: Reconnecting the World through AI Agents (OpenClaw & nanobot & ClaudeCode) https://mochat.io"
+    "description": "A browser extension to create, organize, and reuse customizable AI prompts across multiple AI chat platforms for faster, more efficient interactions."
   },
   {
-    "repo": "kubernetes-sigs/kind",
+    "repo": "smithersai/claude-p",
     "branch": "main",
-    "language": "Go",
-    "description": "Kubernetes IN Docker - local clusters for testing Kubernetes"
+    "language": "Zig",
+    "description": "Drop-in replacement for `claude -p` that drives the interactive Claude Code TUI inside an in-process zmux PTY session."
+  },
+  {
+    "repo": "Nightmare-Eclipse/GreenPlasma",
+    "branch": "main",
+    "language": "C++",
+    "description": "GreenPlasma Windows CTFMON Arbitrary Section Creation Elevation of Privileges Vulnerability"
+  },
+  {
+    "repo": "rit3zh/expo-motion-tabs",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "⚡️ Smooth motion tabs for Expo Router"
   }
 ]
