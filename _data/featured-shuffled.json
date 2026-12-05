@@ -1,146 +1,146 @@
 [
   {
-    "repo": "whompay/inFAMOUSreborn",
+    "repo": "smartcmd/MinecraftConsoles",
     "branch": "main",
-    "language": "C",
-    "description": ""
+    "language": "C++",
+    "description": "A certain block game"
   },
   {
-    "repo": "threeorz1027-svg/quiztube",
+    "repo": "Tejashmakwana/astra-chatgpt-hyperframes",
     "branch": "main",
-    "language": "HTML",
-    "description": ""
+    "language": "JavaScript",
+    "description": "Reproducible Hyperframes source for a ChatGPT adaptation of Rajmoni’s motion-design reference, with raw assets and verified render."
   },
   {
-    "repo": "ultralytics/ultralytics",
+    "repo": "nats-io/nats-server",
+    "branch": "main",
+    "language": "Go",
+    "description": "High-Performance server for NATS.io, the cloud and edge native messaging system."
+  },
+  {
+    "repo": "kubernetes-sigs/kubespray",
+    "branch": "master",
+    "language": "Jinja",
+    "description": "Deploy a Production Ready Kubernetes Cluster"
+  },
+  {
+    "repo": "mongodb/mongo",
+    "branch": "master",
+    "language": "C++",
+    "description": "The MongoDB Database"
+  },
+  {
+    "repo": "strapi/strapi",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first."
+  },
+  {
+    "repo": "PyCQA/flake8",
     "branch": "main",
     "language": "Python",
-    "description": "Ultralytics YOLO 🚀"
+    "description": "flake8 is a python tool that glues together pycodestyle, pyflakes, mccabe, and third-party plugins to check the style and quality of some python code."
   },
   {
-    "repo": "rust-embedded/discovery",
+    "repo": "angular/components",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Component infrastructure and Material Design components for Angular"
+  },
+  {
+    "repo": "crossplane/crossplane",
     "branch": "master",
+    "language": "Go",
+    "description": "The Cloud Native Control Plane"
+  },
+  {
+    "repo": "puppeteer/puppeteer",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "JavaScript API for Chrome and Firefox"
+  },
+  {
+    "repo": "swc-project/swc",
+    "branch": "main",
     "language": "Rust",
-    "description": "Discover the world of microcontrollers through Rust!"
+    "description": "Rust-based platform for the Web"
   },
   {
-    "repo": "SubBoost/subboost",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Clash/Mihomo 订阅转换、增强和管理工具。通过 UI 可视化，一键实现链式代理、精确分流、防 DNS 泄露和多订阅聚合等高级功能。"
-  },
-  {
-    "repo": "do-md/domd",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "thangchung/awesome-dotnet-core",
-    "branch": "master",
-    "language": "C#",
-    "description": ":honeybee: A collection of awesome .NET core libraries, tools, frameworks and software"
-  },
-  {
-    "repo": "Karmacoke/chargen",
+    "repo": "babel/babel-loader",
     "branch": "main",
     "language": "JavaScript",
-    "description": "AI-powered character generator built with React. Create detailed TRPG/Novel characters, NPC system prompts, and visual tags using Gemini, OpenAI, or Local LLMs."
+    "description": "📦 Babel loader for webpack"
   },
   {
-    "repo": "UditAkhourii/adhd",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "ADHD — a skill for coding agents. Tree-of-thought with pruning, built on the Claude Agent SDK. Fans out parallel divergent thoughts under different cognitive frames, scores, prunes traps, deepens the survivors. The no-brainer skill for creative and interdisciplinary work."
-  },
-  {
-    "repo": "lbq110/weread-exporter",
-    "branch": "main",
-    "language": "Python",
-    "description": "微信读书全本导出工具 — Playwright + Canvas Hook 提取完整书籍内容为 Markdown"
-  },
-  {
-    "repo": "1-dr-eam/RecommenderSystem",
-    "branch": "RecommenderSystem",
-    "language": "Python",
-    "description": "本项目复现了工业界常用的且有效的推荐系统各模块，将其进行全链路整合，并提供外部调用API"
-  },
-  {
-    "repo": "grpc/grpc-java",
+    "repo": "webpack-contrib/css-loader",
     "branch": "master",
-    "language": "Java",
-    "description": "The Java gRPC implementation. HTTP/2 based RPC"
-  },
-  {
-    "repo": "PredictiveFlow-Labs/polymarket-btc-5min-15min-up-down-arbitrage-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
-  },
-  {
-    "repo": "espressif/arduino-esp32",
-    "branch": "master",
-    "language": "C++",
-    "description": "Arduino core for the ESP32"
-  },
-  {
-    "repo": "revfactory/harness",
-    "branch": "main",
-    "language": "HTML",
-    "description": "A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use."
-  },
-  {
-    "repo": "zmeyer44/Locker",
-    "branch": "main",
     "language": "JavaScript",
+    "description": "CSS Loader"
+  },
+  {
+    "repo": "soloterm/screen",
+    "branch": "main",
+    "language": "PHP",
+    "description": "A terminal renderer written in pure PHP."
+  },
+  {
+    "repo": "curl/curl",
+    "branch": "master",
+    "language": "C",
+    "description": "A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, POP3, POP3S, RTMP, RTMPS, RTSP, SCP, SFTP, SMB, SMBS, SMTP, SMTPS, TELNET, TFTP, WS and WSS. libcurl offers a myriad of powerful features"
+  },
+  {
+    "repo": "blendi-remade/sprite-sheet-creator",
+    "branch": "master",
+    "language": "TypeScript",
     "description": ""
   },
   {
-    "repo": "andralien/Synapse-Exec",
+    "repo": "mosaxiv/clawlet",
     "branch": "main",
-    "language": "HTML",
-    "description": "Synapse PC v3.2 — Free Roblox Script Executor for Windows 2026. Instant Lua injection, 500+ scripts, auto-update, no key required."
+    "language": "Go",
+    "description": "Lightweight Personal AI Assistant"
   },
   {
-    "repo": "zubair-trabzada/ai-legal-claude",
+    "repo": "grafana/loki",
     "branch": "main",
-    "language": "Python",
-    "description": "AI Legal Assistant skill for Claude Code. Contract review, risk analysis, NDA generation, compliance auditing, negotiation strategy, and PDF reports — 14 skills, 5 parallel agents. If you want to learn how to sell this to real businesses, check out the Skool community"
+    "language": "Go",
+    "description": "Like Prometheus, but for logs."
   },
   {
-    "repo": "marcj/papernews",
+    "repo": "TabbyML/tabby",
     "branch": "main",
-    "language": "Python",
-    "description": "news and articles nicely rendered as calm pdf for readers"
+    "language": "Rust",
+    "description": "Self-hosted AI coding assistant"
   },
   {
-    "repo": "ReinerBRO/grok-register",
-    "branch": "main",
-    "language": "Python",
-    "description": "Automated Grok (x.ai) account registration with DuckMail + headless server support. Auto-push SSO tokens to grok2api."
-  },
-  {
-    "repo": "chartist/chartist",
-    "branch": "develop",
-    "language": "Ruby",
-    "description": "Final Project @ Makers Academy"
-  },
-  {
-    "repo": "NanmiCoder/cc-haha",
+    "repo": "first-fluke/oh-my-ag",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Claude Code 泄露源码 - 本地可运行版本"
+    "description": "The Ultimate Multi-Agent Framework for Google Antigravity. Orchestrate 6 specialized agents via Serena Memory. Parallel CLI execution, real-time observability, and zero-config skills."
   },
   {
-    "repo": "dev-protocol/polymarket-arbitrage-bot",
+    "repo": "iJackUA/awesome-vagrant",
+    "branch": "master",
+    "language": "Other",
+    "description": "A curated list of awesome Vagrant resources, plugins, tutorials and other nice things."
+  },
+  {
+    "repo": "jaywcjlove/awesome-mac",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": " Now we have become very big, Different from the original idea. Collect premium software in various categories."
+  },
+  {
+    "repo": "HKUDS/MoChat",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Polymarket arbitrage bot || Dump Hedge Strategy || detect arbitrage opportunity between UP & Down token prices movement - RTDS based strategical Bot"
+    "description": "MoChat: Reconnecting the World through AI Agents (OpenClaw & nanobot & ClaudeCode) https://mochat.io"
   },
   {
-    "repo": "mchughalex/skate3recomp",
+    "repo": "kubernetes-sigs/kind",
     "branch": "main",
-    "language": "C++",
-    "description": ""
+    "language": "Go",
+    "description": "Kubernetes IN Docker - local clusters for testing Kubernetes"
   }
 ]
