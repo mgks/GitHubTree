@@ -1,63 +1,45 @@
 [
   {
-    "repo": "op7418/guizang-product-video-skill",
+    "repo": "shorwood/slopc",
     "branch": "main",
-    "language": "Python",
-    "description": "归藏 product video skill：复用真实产品组件和设计语言，用代码制作软件更新宣传片。包含分镜文案、原创配乐、动作音效与视频渲染，支持 Claude Code 和 Codex。"
+    "language": "Rust",
+    "description": "A proc macro that uses an hallucination machine to write your function bodies at compile time."
   },
   {
-    "repo": "tvytlx/ai-agent-deep-dive",
+    "repo": "liseami/CCBaga",
     "branch": "main",
-    "language": "Python",
-    "description": "AI Agent 源码深度研究报告"
+    "language": "Rust",
+    "description": ""
   },
   {
-    "repo": "KeyID-AI/agent-kit",
+    "repo": "thepartly/gatehouse",
     "branch": "main",
+    "language": "Rust",
+    "description": "A flexible authorization library that combines role-based (RBAC), attribute-based (ABAC), and relationship-based (ReBAC) access control policies."
+  },
+  {
+    "repo": "vicnaum/bun-demincer",
+    "branch": "master",
     "language": "JavaScript",
-    "description": "Give Claude/Cursor email powers. 27 MCP tools — inbox, send, reply, contacts, search. Free, no signup."
+    "description": "Decompiler, deminifier and deobfuscator for Bun-compiled standalone JavaScript binaries"
   },
   {
-    "repo": "jackwener/wechat-article-to-markdown",
-    "branch": "main",
-    "language": "Python",
-    "description": "微信公众号文章抓取 & Markdown 转换工具 (cheerio + axios + turndown)"
+    "repo": "meteor/meteor",
+    "branch": "devel",
+    "language": "JavaScript",
+    "description": "Meteor, the JavaScript App Platform"
   },
   {
-    "repo": "facebook/jest",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Delightful JavaScript Testing."
-  },
-  {
-    "repo": "knative/serving",
-    "branch": "main",
-    "language": "Go",
-    "description": "Kubernetes-based, scale-to-zero, request-driven compute"
-  },
-  {
-    "repo": "laravel/laravel",
-    "branch": "11.x",
-    "language": "Blade",
-    "description": "Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation for your next big idea — freeing you to create without sweating the small things."
-  },
-  {
-    "repo": "anl331/goey-toast",
+    "repo": "paradigmxyz/evmbench",
     "branch": "main",
     "language": "TypeScript",
-    "description": "A gooey, morphing toast component built on Sonner with Framer Motion animations"
+    "description": "A benchmark and harness for finding and exploiting smart contract bugs"
   },
   {
-    "repo": "YunjueTech/Yunjue-Agent",
+    "repo": "Aidenybai/React-Scan",
     "branch": "main",
-    "language": "Python",
-    "description": "Yunjue Agent: A Fully Reproducible, Zero-Start In-Situ Self-Evolving Agent System for Open-Ended Tasks"
-  },
-  {
-    "repo": "spring-projects/spring-boot",
-    "branch": "main",
-    "language": "Java",
-    "description": "Spring Boot helps you to create Spring-powered, production-grade applications and services with absolute minimum fuss."
+    "language": "TypeScript",
+    "description": "Scan for React performance issues and eliminate slow renders in your app"
   },
   {
     "repo": "delbaoliveira/learn-claude-code",
@@ -66,81 +48,99 @@
     "description": ""
   },
   {
-    "repo": "imxv/Pretty-mermaid-skills",
+    "repo": "mastodon/mastodon",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "To provide AI with Mermaid chart rendering capability, supporting both SVG and ASCII output formats"
+    "language": "Ruby",
+    "description": "Your self-hosted, globally interconnected microblogging community"
   },
   {
-    "repo": "KXJ-WQL/PortalWebsiteSystem",
+    "repo": "jmoiron/sqlx",
+    "branch": "master",
+    "language": "Go",
+    "description": "general purpose extensions to golang's database/sql"
+  },
+  {
+    "repo": "google-research/vision_transformer",
+    "branch": "main",
+    "language": "Jupyter Notebook",
+    "description": "Vision Transformer in JAX."
+  },
+  {
+    "repo": "leon-ai/leon",
+    "branch": "develop",
+    "language": "TypeScript",
+    "description": "🧠 Leon is your open-source personal assistant."
+  },
+  {
+    "repo": "gleam-lang/gleam",
+    "branch": "main",
+    "language": "Rust",
+    "description": "⭐️ A friendly language for building type-safe, scalable systems!"
+  },
+  {
+    "repo": "sigp/lighthouse",
+    "branch": "stable",
+    "language": "Rust",
+    "description": "Ethereum consensus client in Rust"
+  },
+  {
+    "repo": "bumptech/glide",
     "branch": "master",
     "language": "Java",
-    "description": "☃企业门户系统，基于Springboot和Thymeleaf🎪，使用layui前后端分离"
+    "description": "An image loading and caching library for Android focused on smooth scrolling"
   },
   {
-    "repo": "pallets/flask",
-    "branch": "main",
-    "language": "Python",
-    "description": "The Python micro framework for building web applications."
-  },
-  {
-    "repo": "jkudish/librarium",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Multi-provider deep research CLI — fans out queries to multiple search/AI APIs in parallel"
-  },
-  {
-    "repo": "redis/redis",
-    "branch": "unstable",
-    "language": "C",
-    "description": "For developers, who are building real-time data-driven applications, Redis is the preferred, fastest, and most feature-rich cache, data structure server, and document and vector query engine."
-  },
-  {
-    "repo": "AI45Lab/TrinityGuard",
+    "repo": "google/dagger",
     "branch": "master",
-    "language": "Python",
-    "description": "TrinityGuard: A Unified Framework for Safeguarding Multi-Agent System Safety"
+    "language": "Java",
+    "description": "A fast dependency injector for Android and Java."
   },
   {
-    "repo": "fabricjs/fabric.js",
+    "repo": "stepfun-ai/Step-3.5-Flash",
+    "branch": "main",
+    "language": "C++",
+    "description": "Fast, Sharp & Reliable Agentic Intelligence"
+  },
+  {
+    "repo": "trinodb/trino",
     "branch": "master",
-    "language": "TypeScript",
-    "description": "Javascript Canvas Library, SVG-to-Canvas (& canvas-to-SVG) Parser"
+    "language": "Java",
+    "description": "Official repository of Trino, the distributed SQL query engine for big data, formerly known as PrestoSQL (https://trino.io)"
   },
   {
-    "repo": "FrondEnt/PolymarketBTC15mAssistant",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Real-time Polymarket BTC 15m trading assistant for every trader! created by @krajekis"
+    "repo": "firebase/firebase-android-sdk",
+    "branch": "master",
+    "language": "Java",
+    "description": "Firebase Android SDK"
   },
   {
-    "repo": "electron-userland/electron-forge",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ":electron: A complete tool for building and publishing Electron applications"
+    "repo": "jackc/pgx",
+    "branch": "master",
+    "language": "Go",
+    "description": "PostgreSQL driver and toolkit for Go"
   },
   {
-    "repo": "Tencent-Hunyuan/HY3D-Bench",
+    "repo": "amlalabs/amla-sandbox",
     "branch": "main",
     "language": "Python",
     "description": ""
   },
   {
-    "repo": "shuaiplus/NodeWarden",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Minimal Bitwarden-compatible server on Cloudflare Workers for personal use"
-  },
-  {
-    "repo": "karpathy/nanoGPT",
+    "repo": "lib/pq",
     "branch": "master",
-    "language": "Python",
-    "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs."
+    "language": "Go",
+    "description": "Go PostgreSQL driver for database/sql"
   },
   {
-    "repo": "portainer/portainer",
-    "branch": "develop",
-    "language": "TypeScript",
-    "description": "Making Docker and Kubernetes management easy."
+    "repo": "nullclaw/nullclaw",
+    "branch": "main",
+    "language": "Zig",
+    "description": "Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig"
+  },
+  {
+    "repo": "ythx-101/x-tweet-fetcher",
+    "branch": "main",
+    "language": "Python",
+    "description": "🦞 Fetch tweets and replies from X/Twitter without login or API keys. OpenClaw skill."
   }
 ]
