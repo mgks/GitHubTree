@@ -1,146 +1,146 @@
 [
   {
-    "repo": "sindresorhus/awesome-nodejs",
+    "repo": "EL4CTEO/rust-blender-mcp",
     "branch": "main",
-    "language": "Other",
-    "description": ":zap: Delightful Node.js packages and resources"
+    "language": "Rust",
+    "description": "Blender MCP, in Rust. 20x faster tool calls."
   },
   {
-    "repo": "daltoniam/Starscream",
+    "repo": "EvolutionAPI/evo-nexus",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "The open source operating system for AI-powered businesses — built on Claude Code"
+  },
+  {
+    "repo": "0Chencc/clawgod",
+    "branch": "main",
+    "language": "PowerShell",
+    "description": "This is NOT a third-party Claude Code client. ClawGod is a runtime patch applied on top of the official Claude Code. It works with any version — as Claude Code updates, the patch continues to take effect"
+  },
+  {
+    "repo": "go-sql-driver/mysql",
     "branch": "master",
-    "language": "Swift",
-    "description": "Websockets in swift for iOS and OSX"
+    "language": "Go",
+    "description": "Go MySQL Driver is a MySQL driver for Go's (golang) database/sql package"
   },
   {
-    "repo": "amiralibg/unstream",
+    "repo": "dev-protocol/polymarket-kalshi-momentum-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "paste a Spotify / Deezer / Apple Music / YouTube / SoundCloud track, album or playlist URL — or search every catalog at once — and get tagged mp3 files. No accounts, no API keys, nothing paid."
+    "description": "Updated version - A sophisticated automated trading bot that mirrors the positions of a target trader on Polymarket. The bot continuously monitors a specified wallet address and replicates their trading positions in real-time with customizable risk management parameters. polymarket trading bot that do polymarket trading like trading bot on polymark"
   },
   {
-    "repo": "matrix-org/matrix-js-sdk",
-    "branch": "develop",
-    "language": "TypeScript",
-    "description": "Matrix Client-Server SDK for JavaScript"
-  },
-  {
-    "repo": "RyensX/OpenCodex",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "OpenCodex是一个轻量级Codex运行环境，可以让你的任意设备通过Web使用你的电脑上的Codex。/ OpenCodex is a lightweight Codex runtime environment that allows any of your devices to use the Codex on your computer via the Web."
-  },
-  {
-    "repo": "mvanhorn/last30days-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "Claude Code skill that researches any topic across Reddit + X from the last 30 days, then writes copy-paste-ready prompts"
-  },
-  {
-    "repo": "facebookresearch/HyperAgents",
-    "branch": "main",
-    "language": "Python",
-    "description": "Self-referential self-improving agents that can optimize for any computable task"
-  },
-  {
-    "repo": "6-robot/jie_3d_nav",
-    "branch": "main",
-    "language": "Python",
-    "description": "一套基于 ROS 2 Humble 的 3D 导航系统，通过 Web 界面交互。本系统已在智元科技 D1 机器狗以及留形科技 Odin 1 空间定位模组上测试通过。"
-  },
-  {
-    "repo": "SumeLabs/clawra",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Clawra - Openclaw as your girlfriend"
-  },
-  {
-    "repo": "guardrailsio/awesome-python-security",
-    "branch": "master",
-    "language": "Other",
-    "description": "Awesome Python Security resources 🕶🐍🔐"
-  },
-  {
-    "repo": "mizuamedesu/ReportSkills",
-    "branch": "main",
-    "language": "Shell",
+    "repo": "NuvioMedia/NuvioDesktop",
+    "branch": "Dev",
+    "language": "Kotlin",
     "description": ""
   },
   {
-    "repo": "VexedWilosn/AetherSwap",
-    "branch": "main",
-    "language": "Python",
-    "description": "⚗️ AetherSwap：全自动、零代码配置的 Steam 低价余额助手。提供现代化可视化 Web 控制台，基于数学模型智能选品，实现从买入到全自动上架的无人值守交易。"
-  },
-  {
-    "repo": "stackpathLab/polymarket-copy-trading-bot",
+    "repo": "IAmUnbounded/devctx",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot polymarket whale copy trading bot"
+    "description": "Carry context across coding agents/editors/IDEs - Cursor/Windsurf/Claude Code/Antigravity"
   },
   {
-    "repo": "yearn/yearn-finance",
+    "repo": "SUZ-tsinghua/smp",
+    "branch": "master",
+    "language": "Python",
+    "description": ""
+  },
+  {
+    "repo": "ZeroAd-06/MAACodex",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": ""
+  },
+  {
+    "repo": "samanalalokaya/polymarket-copy-trading-bot",
     "branch": "master",
     "language": "JavaScript",
-    "description": "🏦 yearn v2 web interface"
+    "description": "Copies trades from a target Polymarket wallet to your own. Watches the target via REST or WebSocket, then places matching orders (scaled by a multiplier) using the Polymarket CLOB. CLUE: polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading"
   },
   {
-    "repo": "JUk1-GH/gpt-promo-scanner",
+    "repo": "jxnxts/mcp-brasil",
     "branch": "main",
     "language": "Python",
-    "description": "ChatGPT Team(Business) 促销码自动扫描工具 — 批量发现/验证/价格收集，支持 17 国 34 个码，最高折扣 71% | ChatGPT Business promo code scanner — batch discovery, validation, price collection, 34 codes across 17 countries, up to 71% off"
+    "description": "MCP Server para 27 APIs públicas brasileiras"
   },
   {
-    "repo": "rancher/rancher",
+    "repo": "Iwanian/Iwana-Proxy",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "for telegram"
+  },
+  {
+    "repo": "linuxhsj/openclaw-zero-token",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "免token使用openclaw  Use openclaw without a token"
+  },
+  {
+    "repo": "qdrant/qdrant",
+    "branch": "master",
+    "language": "Rust",
+    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/"
+  },
+  {
+    "repo": "restic/restic",
     "branch": "master",
     "language": "Go",
-    "description": "Complete container management platform"
+    "description": "Fast, secure, efficient backup program"
   },
   {
-    "repo": "nyanko3141592/remotion-voicevox-template",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Remotion + VOICEVOX動画テンプレート（ずんだもん＆めたん掛け合い動画）"
-  },
-  {
-    "repo": "openfi-dao/kalshi-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot kalshi trading bot"
-  },
-  {
-    "repo": "6551Team/daily-news",
-    "branch": "main",
-    "language": "Python",
-    "description": "Daily news and hot topics via the 6551 API. Supports news categories, hot news articles, and trending tweets by category."
-  },
-  {
-    "repo": "vuciv/artblock",
+    "repo": "videojs/video.js",
     "branch": "main",
     "language": "JavaScript",
-    "description": "Every ad on the internet, replaced with fine art from public museum and NASA collections."
+    "description": "Video.js - open source HTML5 video player"
   },
   {
-    "repo": "aiming-lab/AutoHarness",
+    "repo": "neosigmaai/auto-harness",
     "branch": "main",
     "language": "Python",
-    "description": "AutoHarness: Automated Harness Engineering for AI Agents"
+    "description": ""
   },
   {
-    "repo": "jwasham/coding-interview-university",
+    "repo": "kossisoroyce/timber",
     "branch": "main",
-    "language": "Other",
-    "description": "A complete computer science study plan to become a software engineer."
+    "language": "Python",
+    "description": "Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost & ONNX models into native C99 inference code. One command to load, one command to serve. 336x faster than Python inference."
   },
   {
-    "repo": "freeCodeCamp/freeCodeCamp",
+    "repo": "levy-street/world-of-claudecraft",
     "branch": "main",
     "language": "TypeScript",
-    "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free."
+    "description": ""
   },
   {
-    "repo": "jasonkneen/openclicky",
+    "repo": "webpack-contrib/css-loader",
+    "branch": "master",
+    "language": "JavaScript",
+    "description": "CSS Loader"
+  },
+  {
+    "repo": "nextlevelbuilder/goclaw",
     "branch": "main",
-    "language": "Swift",
-    "description": "openclicky -- the open source version of clicky"
+    "language": "Go",
+    "description": "Multi-agent AI gateway with teams, delegation & orchestration. Single Go binary, 11+ LLM providers, 5 channels."
+  },
+  {
+    "repo": "jackwener/xhs-cli",
+    "branch": "main",
+    "language": "Python",
+    "description": "小红书命令行工具 — 搜索、阅读、点赞、收藏、评论，全在终端完成 | Xiaohongshu CLI"
+  },
+  {
+    "repo": "jwangkun/loops",
+    "branch": "main",
+    "language": "Python",
+    "description": "Loop（循环） 是一种用于AI编程助手（如 Claude Code、Cursor）的自动化工作流指令集。它通过执行→检查→修复→重复的闭环模式，让AI能够自主完成开发任务，直到达到预设目标。"
+  },
+  {
+    "repo": "software-mansion/react-native-screens",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Native navigation primitives for your React Native app."
   }
 ]
