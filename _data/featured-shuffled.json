@@ -1,146 +1,146 @@
 [
   {
-    "repo": "rq/rq",
-    "branch": "master",
+    "repo": "QwenAudio/Qwen-Audio-Jev",
+    "branch": "main",
     "language": "Python",
-    "description": "Simple job queues for Python"
+    "description": "Qwen-Audio-Jev turns audio, a natural-language question, and an explicit answer space into a structured decision. A dedicated decision head returns probabilities or a rating in one question-conditioned forward pass, without autoregressive answer generation or free-text answer parsing."
   },
   {
-    "repo": "chrismoos/1xbts",
+    "repo": "frontier-harness-eval/eval",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Public results and task definitions for FrontierHarness Eval"
+  },
+  {
+    "repo": "hi-nikola/hand-drawn-explainer-video-nikola",
+    "branch": "main",
+    "language": "Python",
+    "description": "中文手绘知识讲解视频 Codex Skill：逐笔故事、双语义岛、让怪诞小黑动起来与程序动画"
+  },
+  {
+    "repo": "spheresailmakerreach/swapper-valorant",
+    "branch": "main",
+    "language": "C#",
+    "description": "Valorant Skin Swapper — change weapon skins, knife models, and agent appearances. Client-side modifications only. For educational purposes."
+  },
+  {
+    "repo": "penso/herdr-gpui",
     "branch": "main",
     "language": "Rust",
-    "description": "CDMA2000 Open Source Cellular Network"
+    "description": "Native macOS client for Herdr, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon."
   },
   {
-    "repo": "ferdinandobons/brand-docs",
-    "branch": "main",
-    "language": "Python",
-    "description": "BrandDocs is a set of agent skills that learn your existing Word, PowerPoint and Excel templates and generate new on-brand documents from them. Unlike generic AI document generators, it preserves brand, structure, styles and formulas by construction. Built for Claude Code, Codex and compatible AI agents."
-  },
-  {
-    "repo": "GraeLefix/GITVERSE",
+    "repo": "smontlouis/bible-strong-avatar-lab",
     "branch": "main",
     "language": "TypeScript",
-    "description": "🔍 Reverse engineer any codebase into a build prompt — architecture breakdown, ASCII blueprint, and AI-ready reconstruction prompt"
-  },
-  {
-    "repo": "stepfun-ai/Step-3.5-Flash",
-    "branch": "main",
-    "language": "C++",
-    "description": "Fast, Sharp & Reliable Agentic Intelligence"
-  },
-  {
-    "repo": "karpathy/KarpathyTalk",
-    "branch": "master",
-    "language": "Go",
-    "description": "A positive developer community for builders and agents."
-  },
-  {
-    "repo": "zzzhhh1/techshare-proxy-turbo",
-    "branch": "main",
-    "language": "Dockerfile",
     "description": ""
   },
   {
-    "repo": "sherlock-488/xchat-playground",
+    "repo": "albertobeiz/kindergrimm",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Procedural doodle characters drawn as if by hand on cream paper — and Kindergrimm, the game they live in"
+  },
+  {
+    "repo": "icesixgod/codex-trajectory",
     "branch": "main",
     "language": "Python",
-    "description": "Local simulator & replay lab for XChat bots — debug webhooks, replay events, test E2EE flows without burning API credits"
+    "description": "Privacy-aware trajectory viewer for local Codex task logs"
   },
   {
-    "repo": "qdrant/qdrant",
-    "branch": "master",
-    "language": "Rust",
-    "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/"
-  },
-  {
-    "repo": "go-sql-driver/mysql",
-    "branch": "master",
-    "language": "Go",
-    "description": "Go MySQL Driver is a MySQL driver for Go's (golang) database/sql package"
-  },
-  {
-    "repo": "0xSero/glm-5.2-sm120",
-    "branch": "main",
-    "language": "Shell",
-    "description": "GLM-5.2-NVFP4-REAP-469B serving on SM120 (4× RTX PRO 6000 Blackwell) — one-command vLLM launch recipe, 250K context, DeepSeek Sparse Attention + MTP speculative decode"
-  },
-  {
-    "repo": "TwoSevenOneT/EDRChoker",
-    "branch": "master",
-    "language": "C#",
-    "description": "A tool uses the QoS Policy (Pacer.sys) to throttle Endpoint Detection and Response (EDR) agents from connecting to the server."
-  },
-  {
-    "repo": "newrelic/newrelic-java-agent",
-    "branch": "main",
-    "language": "Java",
-    "description": "The New Relic Java agent"
-  },
-  {
-    "repo": "codetrybe/polymarket-kalshi-arbitrage-bot",
+    "repo": "ewindmer/polymarket-arbitrage-trading-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "polymarket kalshi arbitrage bot kalshi arbitrage bot kalshi trading bot"
+    "description": "polymarket arbitrage trading bot"
   },
   {
-    "repo": "Happy-Chen-CH/Educational_RAG_System",
+    "repo": "elvirarolando64992854260/IDM-6.42-Patch-Lifetime-Ver-26",
+    "branch": "main",
+    "language": "HTML",
+    "description": "Improve internet stability with tools and settings that reduce drops, fix weak connections, and keep your network steady on any device"
+  },
+  {
+    "repo": "chuspeeism/iphone-duo",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Interactive iPhone Duo fold animation with projected screen UI, progressive blur, and custom image uploads. Built with Three.js."
+  },
+  {
+    "repo": "Joyi-code/DeepSeekMonitorWindows",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Windows desktop monitor for DeepSeek balance and usage, built with Tauri, React and Rust."
+  },
+  {
+    "repo": "boona13/glb-shrink",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": ""
+  },
+  {
+    "repo": "PanisHandsome/ai-rules-sync",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Keep one source of truth for your AI coding-agent rules. Convert and sync between AGENTS.md, CLAUDE.md, .cursorrules, Copilot, Windsurf, Cline, Aider & Gemini — or scaffold a fresh AGENTS.md. Zero dependencies."
+  },
+  {
+    "repo": "alexgreensh/anidoodle",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Hand-drawn art and animation, written as code. Illustrations, loops, stickers and scored films in nine styles, identical on every render."
+  },
+  {
+    "repo": "adobe/react-spectrum",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences."
+  },
+  {
+    "repo": "MirroS-Lab/HarnessEval-W",
     "branch": "main",
     "language": "Python",
-    "description": "面向教育场景的RAG智能问答系统，融合关键词匹配与语义检索双引擎，融合MySQL和RAG技术，先经过MySQL数据库的检索(还融合了Redis辅助储存和搜索)，若无符合条件答案，则进入RAG系统，RAG知识库中的知识储存在Milvus向量数据库中"
+    "description": "HarnessEval-W: Agentifying the Evaluation of Visual Worlds"
   },
   {
-    "repo": "triggerdotdev/trigger.dev",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Trigger.dev – build and deploy fully‑managed AI agents and workflows"
-  },
-  {
-    "repo": "itsinseong/value-for-fable",
+    "repo": "ReactiveX/RxPY",
     "branch": "master",
     "language": "Python",
-    "description": "Opus에 근접한 품질을 Sonnet 단가에 — 가성비 AI 운영 모델을 직접 구축한 Claude Code 프로젝트"
+    "description": "ReactiveX for Python"
   },
   {
-    "repo": "Tencent/tdesign-react",
+    "repo": "logicrw/awesome-jev-projects",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "A React UI components lib for TDesign."
+    "language": "JavaScript",
+    "description": "Awesome Jev: source-backed open-source ecosystem radar, plain-language project discovery, and automatic GitHub sync"
   },
   {
-    "repo": "therealaleph/MasterHttpRelayVPN-RUST",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Rust port of @masterking32's MasterHttpRelayVPN — all credit to @masterking32 for the original idea and Python implementation. Free DPI bypass via a Google Apps Script relay with TLS SNI concealment. CLI + cross-platform desktop UI, HTTP + SOCKS5 proxy, no runtime deps."
-  },
-  {
-    "repo": "warpdot-dev/composio",
-    "branch": "next",
-    "language": "TypeScript",
-    "description": "typescript python sdk ai-agents anthropic openapi langchain openai-agents llamaindex mastra vercel-ai mcp oauth saas llm integrations agent-tools automation cloudflare google-gemini tooling rag multi-provider developer-sdk composable-actions webhook-triggers"
-  },
-  {
-    "repo": "getsentry/sentry",
-    "branch": "master",
-    "language": "Python",
-    "description": "Developer-first error tracking and performance monitoring"
-  },
-  {
-    "repo": "iad1tya/EchoTube",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "Open-source YouTube client - enjoy an ad-free experience in a lightweight app, no account required."
-  },
-  {
-    "repo": "homebridge/homebridge",
-    "branch": "latest",
-    "language": "TypeScript",
-    "description": "HomeKit support for the impatient."
-  },
-  {
-    "repo": "EvoLinkAI/awesome-gpt-image-2-prompts",
+    "repo": "kernullist/PseudoForge",
     "branch": "main",
     "language": "Python",
-    "description": "Curated GPT-Image-2 prompts and image examples across portraits, posters, UI mockups, character sheets, and community experiments."
+    "description": "An IDA Pro / Hex-Rays plugin that turns noisy pseudocode into reviewable, kernel-aware cleanup artifacts"
+  },
+  {
+    "repo": "MengTo/sylva",
+    "branch": "main",
+    "language": "HTML",
+    "description": "An interactive Three.js landscape study with a procedural, pointer-responsive moss world."
+  },
+  {
+    "repo": "omdsh-dev/dsh-at-file",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Codex-style @file mentions for DeepSeek Harness: search workspace files in the composer and attach their contents to prompts."
+  },
+  {
+    "repo": "pallets/flask",
+    "branch": "main",
+    "language": "Python",
+    "description": "The Python micro framework for building web applications."
+  },
+  {
+    "repo": "hewzhew/dsh-agent-rp",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "SillyTavern migration and next-generation Agent RP for DSH"
   }
 ]
