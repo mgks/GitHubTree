@@ -1,81 +1,51 @@
 [
   {
-    "repo": "EL4CTEO/rust-blender-mcp",
+    "repo": "rq/rq",
+    "branch": "master",
+    "language": "Python",
+    "description": "Simple job queues for Python"
+  },
+  {
+    "repo": "chrismoos/1xbts",
     "branch": "main",
     "language": "Rust",
-    "description": "Blender MCP, in Rust. 20x faster tool calls."
+    "description": "CDMA2000 Open Source Cellular Network"
   },
   {
-    "repo": "EvolutionAPI/evo-nexus",
+    "repo": "ferdinandobons/brand-docs",
+    "branch": "main",
+    "language": "Python",
+    "description": "BrandDocs is a set of agent skills that learn your existing Word, PowerPoint and Excel templates and generate new on-brand documents from them. Unlike generic AI document generators, it preserves brand, structure, styles and formulas by construction. Built for Claude Code, Codex and compatible AI agents."
+  },
+  {
+    "repo": "GraeLefix/GITVERSE",
     "branch": "main",
     "language": "TypeScript",
-    "description": "The open source operating system for AI-powered businesses — built on Claude Code"
+    "description": "🔍 Reverse engineer any codebase into a build prompt — architecture breakdown, ASCII blueprint, and AI-ready reconstruction prompt"
   },
   {
-    "repo": "0Chencc/clawgod",
+    "repo": "stepfun-ai/Step-3.5-Flash",
     "branch": "main",
-    "language": "PowerShell",
-    "description": "This is NOT a third-party Claude Code client. ClawGod is a runtime patch applied on top of the official Claude Code. It works with any version — as Claude Code updates, the patch continues to take effect"
+    "language": "C++",
+    "description": "Fast, Sharp & Reliable Agentic Intelligence"
   },
   {
-    "repo": "go-sql-driver/mysql",
+    "repo": "karpathy/KarpathyTalk",
     "branch": "master",
     "language": "Go",
-    "description": "Go MySQL Driver is a MySQL driver for Go's (golang) database/sql package"
+    "description": "A positive developer community for builders and agents."
   },
   {
-    "repo": "dev-protocol/polymarket-kalshi-momentum-trading-bot",
+    "repo": "zzzhhh1/techshare-proxy-turbo",
     "branch": "main",
-    "language": "TypeScript",
-    "description": "Updated version - A sophisticated automated trading bot that mirrors the positions of a target trader on Polymarket. The bot continuously monitors a specified wallet address and replicates their trading positions in real-time with customizable risk management parameters. polymarket trading bot that do polymarket trading like trading bot on polymark"
-  },
-  {
-    "repo": "NuvioMedia/NuvioDesktop",
-    "branch": "Dev",
-    "language": "Kotlin",
+    "language": "Dockerfile",
     "description": ""
   },
   {
-    "repo": "IAmUnbounded/devctx",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Carry context across coding agents/editors/IDEs - Cursor/Windsurf/Claude Code/Antigravity"
-  },
-  {
-    "repo": "SUZ-tsinghua/smp",
-    "branch": "master",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "ZeroAd-06/MAACodex",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "samanalalokaya/polymarket-copy-trading-bot",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "Copies trades from a target Polymarket wallet to your own. Watches the target via REST or WebSocket, then places matching orders (scaled by a multiplier) using the Polymarket CLOB. CLUE: polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading"
-  },
-  {
-    "repo": "jxnxts/mcp-brasil",
+    "repo": "sherlock-488/xchat-playground",
     "branch": "main",
     "language": "Python",
-    "description": "MCP Server para 27 APIs públicas brasileiras"
-  },
-  {
-    "repo": "Iwanian/Iwana-Proxy",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "for telegram"
-  },
-  {
-    "repo": "linuxhsj/openclaw-zero-token",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "免token使用openclaw  Use openclaw without a token"
+    "description": "Local simulator & replay lab for XChat bots — debug webhooks, replay events, test E2EE flows without burning API credits"
   },
   {
     "repo": "qdrant/qdrant",
@@ -84,63 +54,93 @@
     "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/"
   },
   {
-    "repo": "restic/restic",
+    "repo": "go-sql-driver/mysql",
     "branch": "master",
     "language": "Go",
-    "description": "Fast, secure, efficient backup program"
+    "description": "Go MySQL Driver is a MySQL driver for Go's (golang) database/sql package"
   },
   {
-    "repo": "videojs/video.js",
+    "repo": "0xSero/glm-5.2-sm120",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "Video.js - open source HTML5 video player"
+    "language": "Shell",
+    "description": "GLM-5.2-NVFP4-REAP-469B serving on SM120 (4× RTX PRO 6000 Blackwell) — one-command vLLM launch recipe, 250K context, DeepSeek Sparse Attention + MTP speculative decode"
   },
   {
-    "repo": "neosigmaai/auto-harness",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "kossisoroyce/timber",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ollama for classical ML models. AOT compiler that turns XGBoost, LightGBM, scikit-learn, CatBoost & ONNX models into native C99 inference code. One command to load, one command to serve. 336x faster than Python inference."
-  },
-  {
-    "repo": "levy-street/world-of-claudecraft",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": ""
-  },
-  {
-    "repo": "webpack-contrib/css-loader",
+    "repo": "TwoSevenOneT/EDRChoker",
     "branch": "master",
-    "language": "JavaScript",
-    "description": "CSS Loader"
+    "language": "C#",
+    "description": "A tool uses the QoS Policy (Pacer.sys) to throttle Endpoint Detection and Response (EDR) agents from connecting to the server."
   },
   {
-    "repo": "nextlevelbuilder/goclaw",
+    "repo": "newrelic/newrelic-java-agent",
     "branch": "main",
-    "language": "Go",
-    "description": "Multi-agent AI gateway with teams, delegation & orchestration. Single Go binary, 11+ LLM providers, 5 channels."
+    "language": "Java",
+    "description": "The New Relic Java agent"
   },
   {
-    "repo": "jackwener/xhs-cli",
-    "branch": "main",
-    "language": "Python",
-    "description": "小红书命令行工具 — 搜索、阅读、点赞、收藏、评论，全在终端完成 | Xiaohongshu CLI"
-  },
-  {
-    "repo": "jwangkun/loops",
-    "branch": "main",
-    "language": "Python",
-    "description": "Loop（循环） 是一种用于AI编程助手（如 Claude Code、Cursor）的自动化工作流指令集。它通过执行→检查→修复→重复的闭环模式，让AI能够自主完成开发任务，直到达到预设目标。"
-  },
-  {
-    "repo": "software-mansion/react-native-screens",
+    "repo": "codetrybe/polymarket-kalshi-arbitrage-bot",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Native navigation primitives for your React Native app."
+    "description": "polymarket kalshi arbitrage bot kalshi arbitrage bot kalshi trading bot"
+  },
+  {
+    "repo": "Happy-Chen-CH/Educational_RAG_System",
+    "branch": "main",
+    "language": "Python",
+    "description": "面向教育场景的RAG智能问答系统，融合关键词匹配与语义检索双引擎，融合MySQL和RAG技术，先经过MySQL数据库的检索(还融合了Redis辅助储存和搜索)，若无符合条件答案，则进入RAG系统，RAG知识库中的知识储存在Milvus向量数据库中"
+  },
+  {
+    "repo": "triggerdotdev/trigger.dev",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Trigger.dev – build and deploy fully‑managed AI agents and workflows"
+  },
+  {
+    "repo": "itsinseong/value-for-fable",
+    "branch": "master",
+    "language": "Python",
+    "description": "Opus에 근접한 품질을 Sonnet 단가에 — 가성비 AI 운영 모델을 직접 구축한 Claude Code 프로젝트"
+  },
+  {
+    "repo": "Tencent/tdesign-react",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A React UI components lib for TDesign."
+  },
+  {
+    "repo": "therealaleph/MasterHttpRelayVPN-RUST",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Rust port of @masterking32's MasterHttpRelayVPN — all credit to @masterking32 for the original idea and Python implementation. Free DPI bypass via a Google Apps Script relay with TLS SNI concealment. CLI + cross-platform desktop UI, HTTP + SOCKS5 proxy, no runtime deps."
+  },
+  {
+    "repo": "warpdot-dev/composio",
+    "branch": "next",
+    "language": "TypeScript",
+    "description": "typescript python sdk ai-agents anthropic openapi langchain openai-agents llamaindex mastra vercel-ai mcp oauth saas llm integrations agent-tools automation cloudflare google-gemini tooling rag multi-provider developer-sdk composable-actions webhook-triggers"
+  },
+  {
+    "repo": "getsentry/sentry",
+    "branch": "master",
+    "language": "Python",
+    "description": "Developer-first error tracking and performance monitoring"
+  },
+  {
+    "repo": "iad1tya/EchoTube",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "Open-source YouTube client - enjoy an ad-free experience in a lightweight app, no account required."
+  },
+  {
+    "repo": "homebridge/homebridge",
+    "branch": "latest",
+    "language": "TypeScript",
+    "description": "HomeKit support for the impatient."
+  },
+  {
+    "repo": "EvoLinkAI/awesome-gpt-image-2-prompts",
+    "branch": "main",
+    "language": "Python",
+    "description": "Curated GPT-Image-2 prompts and image examples across portraits, posters, UI mockups, character sheets, and community experiments."
   }
 ]
