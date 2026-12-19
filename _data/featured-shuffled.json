@@ -1,146 +1,146 @@
 [
   {
-    "repo": "yaofeino1/tech-distiller",
+    "repo": "Electricitysheep/dsh-handbook",
     "branch": "main",
     "language": "Python",
-    "description": "把公司技术文档蒸馏成按职位方向过滤的结构化技术报告 | Inspired by colleague-skill & ex-skill"
+    "description": "DeepSeek Harness (dsh) 从 0 到 1 深度手册：安装/插件开发/性能调优/实测案例/同模型多 Agent 实测对比（中文 + 英文 PDF）"
   },
   {
-    "repo": "Reyhankunlah/Yuzu-Emulator-Nintendo-Switch",
-    "branch": "main",
-    "language": "C++",
-    "description": "Yuzu Emulator Download April 2026 Eden Citron Switch Performance Fix Sudachi Update Suyu Legacy Archive Ryujinx vs Nuzu Best Android Emulator Snapdragon Mali GPU Game Preservation Tutorial High FPS Low Latency Shader Cache Firmware Keys 18.0.0 Pro Controller Support Steam Deck Optimization Free Full Version Latest Build"
-  },
-  {
-    "repo": "Thearas/wechat-db-decrypt-macos",
-    "branch": "main",
-    "language": "Python",
-    "description": "macOS arm64 微信 4.1 数据库解密，只在最新的微信 4.1.2.241 测试过，不支持4.0 以下版本"
-  },
-  {
-    "repo": "nodemailer/nodemailer",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "✉️ Send e-mails with Node.JS – easy as cake!"
-  },
-  {
-    "repo": "TristanH/wikiwise",
-    "branch": "main",
-    "language": "HTML",
-    "description": ""
-  },
-  {
-    "repo": "raspberrypi/firmware",
-    "branch": "master",
-    "language": "Other",
-    "description": "This repository contains pre-compiled binaries of the current Raspberry Pi  kernel and modules, userspace libraries, and bootloader/GPU firmware."
-  },
-  {
-    "repo": "UNDERdecoded/Gen2Recomped",
-    "branch": "main",
-    "language": "C",
-    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified"
-  },
-  {
-    "repo": "millionco/debug-agent",
+    "repo": "Windy3f3f3f3f/claude-code-from-scratch",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Debugging skill for AI agents"
+    "description": "Build your own coding agent from scratch in ~1300 lines of TypeScript. / 从零构建你自己的 Claude Code，~1300 行代码，分步教程"
   },
   {
-    "repo": "EmGi96/TrailPrint3D",
-    "branch": "main",
-    "language": "Python",
-    "description": ""
-  },
-  {
-    "repo": "Fenng/Tech-Doc-Style-Chinese",
-    "branch": "main",
-    "language": "Python",
-    "description": "Yet another reusable writing skill for Chinese technical documentation and product copy."
-  },
-  {
-    "repo": "github/super-linter",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Combination of multiple linters to install as a GitHub Action"
-  },
-  {
-    "repo": "serverless/serverless",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services."
-  },
-  {
-    "repo": "patterniha/SNI-Spoofing",
-    "branch": "main",
-    "language": "Python",
-    "description": "Bypass DPI with IP/TCP-Header manipulation"
-  },
-  {
-    "repo": "elastic/kibana",
+    "repo": "better-auth/better-hub",
     "branch": "main",
     "language": "TypeScript",
-    "description": "Your window into all of your data"
+    "description": "Re-imagining code collaboration for humans and agents"
   },
   {
-    "repo": "aosabook/500lines",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "500 Lines or Less"
-  },
-  {
-    "repo": "PackAshReside79/TG-WS-Proxy-v1.7.1",
+    "repo": "microsoft/guidance",
     "branch": "main",
-    "language": "Python",
-    "description": ""
+    "language": "Jupyter Notebook",
+    "description": "A guidance language for controlling large language models."
   },
   {
-    "repo": "ansible/awx",
-    "branch": "devel",
-    "language": "Python",
-    "description": "AWX provides a web-based user interface, REST API, and task engine built on top of Ansible. It is one of the upstream projects for Red Hat Ansible Automation Platform."
-  },
-  {
-    "repo": "pytorch/vision",
-    "branch": "main",
-    "language": "Python",
-    "description": "Datasets, Transforms and Models specific to Computer Vision"
-  },
-  {
-    "repo": "vercel/hyper",
+    "repo": "vercel/swr",
     "branch": "main",
     "language": "TypeScript",
-    "description": "A terminal built on web technologies"
+    "description": "React Hooks for Data Fetching"
   },
   {
-    "repo": "airbnb/javascript",
-    "branch": "master",
+    "repo": "cloudflare/pingora",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A library for building fast, reliable and evolvable network services."
+  },
+  {
+    "repo": "h5bp/html5-boilerplate",
+    "branch": "main",
     "language": "JavaScript",
-    "description": "JavaScript Style Guide"
+    "description": "A professional front-end template for building fast, robust, and adaptable web apps or sites."
   },
   {
-    "repo": "AdguardTeam/AdGuardHome",
+    "repo": "junegunn/fzf",
     "branch": "master",
     "language": "Go",
-    "description": "Network-wide ads & trackers blocking DNS server"
+    "description": ":cherry_blossom: A command-line fuzzy finder"
   },
   {
-    "repo": "simular-ai/simulang",
+    "repo": "TabbyML/tabby",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Self-hosted AI coding assistant"
+  },
+  {
+    "repo": "fabricjs/fabric.js",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Javascript Canvas Library, SVG-to-Canvas (& canvas-to-SVG) Parser"
+  },
+  {
+    "repo": "v2fly/v2ray-core",
+    "branch": "master",
+    "language": "Go",
+    "description": "A platform for building proxies to bypass network restrictions."
+  },
+  {
+    "repo": "iterative/dvc",
+    "branch": "main",
+    "language": "Python",
+    "description": "🦉 Data Versioning and ML Experiments"
+  },
+  {
+    "repo": "GoAdminGroup/go-admin",
+    "branch": "master",
+    "language": "Go",
+    "description": "A golang framework helps gopher to build a data visualization and admin panel in ten minutes"
+  },
+  {
+    "repo": "faker-js/faker",
     "branch": "main",
     "language": "TypeScript",
-    "description": ""
+    "description": "Generate massive amounts of fake data in the browser and node.js"
   },
   {
-    "repo": "pmndrs/react-three-fiber",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "🇨🇭 A React renderer for Three.js"
+    "repo": "node-fetch/node-fetch",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A light-weight module that brings the Fetch API to Node.js"
   },
   {
-    "repo": "yarnpkg/berry",
+    "repo": "signalapp/Signal-Android",
+    "branch": "main",
+    "language": "Kotlin",
+    "description": "A private messenger for Android."
+  },
+  {
+    "repo": "graphql/graphql-js",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A reference implementation of GraphQL for JavaScript"
+  },
+  {
+    "repo": "Koenkk/zigbee2mqtt",
     "branch": "master",
     "language": "TypeScript",
-    "description": "📦🐈 Active development trunk for Yarn ⚒"
+    "description": "Zigbee 🐝 to MQTT bridge 🌉, get rid of your proprietary Zigbee bridges 🔨"
+  },
+  {
+    "repo": "go-resty/resty",
+    "branch": "master",
+    "language": "Go",
+    "description": "Simple HTTP, REST, and SSE client library for Go"
+  },
+  {
+    "repo": "huggingface/trl",
+    "branch": "main",
+    "language": "Python",
+    "description": "Train transformer language models with reinforcement learning."
+  },
+  {
+    "repo": "microsoft/LlamaSharp",
+    "branch": "main",
+    "language": "Other",
+    "description": ".NET library for Llama model inference."
+  },
+  {
+    "repo": "tailwindcss/tailwindcss",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "A utility-first CSS framework for rapid UI development."
+  },
+  {
+    "repo": "laravel/laravel",
+    "branch": "11.x",
+    "language": "Blade",
+    "description": "Laravel is a web application framework with expressive, elegant syntax. We’ve already laid the foundation for your next big idea — freeing you to create without sweating the small things."
+  },
+  {
+    "repo": "cilium/hubble",
+    "branch": "main",
+    "language": "Makefile",
+    "description": "Hubble - Network, Service & Security Observability for Kubernetes using eBPF"
   }
 ]
