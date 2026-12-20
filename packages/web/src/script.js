@@ -1,4 +1,5 @@
 import { GitHubTree } from 'gh-tree';
+import { findFileRowForOpen, getLastCommitInfo } from './file-details.js';
 
 // --- State ---
 let gt = new GitHubTree(); 
@@ -823,6 +824,7 @@ function renderVisible(regex = null) {
 
     // Event Delegation
     els.treeContent.onclick = handleTreeClick;
+    els.treeContent.ondblclick = handleTreeDoubleClick;
 }
 
 // --- Preview Logic ---
@@ -915,6 +917,16 @@ function handleTreeClick(e) {
         const path = folderRow.dataset.path;
         toggleFolder(path);
     }
+}
+
+function handleTreeDoubleClick(e) {
+    const row = findFileRowForOpen(e);
+    if (!row) return;
+    const path = row.dataset.path;
+    const item = currentData.find(d => d.path === path);
+    if (!item) return;
+    if (els.previewOverlay.classList.contains('visible') && activeDetailItem?.path === path) return;
+    showFileDetailsModal(item);
 }
 
 // Fast $O(1)$ Folder Toggle with instant re-render
@@ -1759,12 +1771,15 @@ async function fetchLastUpdated(repo, path, branch) {
 
         const commits = await res.json();
         if (commits && commits.length > 0) {
-            const commitObj = commits[0];
-            const dateStr = commitObj.commit.committer.date;
-            const formattedDate = formatDate(dateStr);
-            const author = commitObj.commit.committer.name || commitObj.commit.author.name;
-            const message = commitObj.commit.message.split('\n')[0]; // only first line
+            const commit = getLastCommitInfo(commits[0]);
+            if (!commit) {
+                el.innerText = "No commit history found.";
+                return;
+            }
 
+            const formattedDate = formatDate(commit.date);
+            const author = commit.author;
+            const message = commit.message;
             const commitInfo = {
                 date: formattedDate,
                 author: author,
