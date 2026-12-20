@@ -1,81 +1,57 @@
 [
   {
-    "repo": "facebookresearch/atlas-lean",
-    "branch": "main",
-    "language": "Lean",
-    "description": "ATLAS Autoformalized Textbook Library At Scale"
-  },
-  {
-    "repo": "avacocloud/netlify-XHHTP",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": ""
-  },
-  {
-    "repo": "duriantaco/fyn",
-    "branch": "main",
-    "language": "Rust",
-    "description": "Fyn is a privacy-first fork of uv for fast Python package management, dependency resolution, virtual environments, and pyproject.toml workflows."
-  },
-  {
-    "repo": "anthnykr/codex-voice",
-    "branch": "main",
-    "language": "Swift",
-    "description": ""
-  },
-  {
-    "repo": "cathrynlavery/diagram-design",
-    "branch": "main",
-    "language": "HTML",
-    "description": "Thirteen editorial diagram types for Claude Code. Self-contained HTML + SVG. No shadows, no Mermaid-slop."
-  },
-  {
-    "repo": "mpiorowski/late-sh",
-    "branch": "main",
-    "language": "Rust",
-    "description": "A cozy terminal clubhouse for developers. Lofi beats, casual games, chat, and tech news, all via SSH."
-  },
-  {
-    "repo": "localai-org/skin-tokens.cpp",
+    "repo": "facebook/folly",
     "branch": "main",
     "language": "C++",
-    "description": "C++/GGML conversion of VAST-AI SkinTokens; Auto rigs a mesh ready for animation"
+    "description": "An open-source C++ library developed and used at Facebook."
   },
   {
-    "repo": "orchetron/storm",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "A compositor-based terminal UI framework. Fast. Layered. Unstoppable."
-  },
-  {
-    "repo": "cosmic-market/polymarket-copy-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "polymarket copy trading Bot polymarket copy trading Bot polymarket copy trading Bot polymarket copy trading Bot polymarket copy trading Bot polymarket copy trading Bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrading bot polymarket copytrade"
-  },
-  {
-    "repo": "opa334/darksword-kexploit",
-    "branch": "main",
-    "language": "Objective-C",
-    "description": "iOS <=26.0.1 DarkSword Kernel Exploit reimplemented in Objective-C"
-  },
-  {
-    "repo": "AFahim02/House-Flipper-2-Multiplayer",
+    "repo": "nace-ai/kapitsa",
     "branch": "main",
     "language": "C++",
-    "description": "House Flipper Free For PC Multiplayer 2026 is the complete unlocked Windows version of the popular house renovation simulator with full multiplayer support. Buy, renovate, decorate and sell houses with unlimited money and all DLCs included. Now you can flip houses together with friends in co-op mode."
+    "description": "Blazing fast Apple Silicon optimized inference engine built for Qwen and Nemotron. OpenAI + Anthropic API compatible. Built by folks from nace.ai"
   },
   {
-    "repo": "theja0473/automotive-claude-code-agents",
-    "branch": "main",
-    "language": "Python",
-    "description": "Automotive software engineering is one of the most complex and regulated domains in the world. Engineers juggle **ISO 26262 functional safety**, **AUTOSAR architectures**, **MISRA compliance**, **cybersecurity standards**, and **real-time embedded constraints** -- all while shipping on aggressive timelines."
+    "repo": "SamNet-dev/dnstm-setup",
+    "branch": "master",
+    "language": "Shell",
+    "description": "Interactive setup wizard for dnstm — automated DNS-based network configuration"
   },
   {
-    "repo": "sparkyniner/DRISH-X-Satellite-powered-freight-intelligence-",
+    "repo": "antfu/tsnapi",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Library public API snapshot testing for runtime exports and type declarations."
+  },
+  {
+    "repo": "maaslalani/sheets",
+    "branch": "main",
+    "language": "Go",
+    "description": "Terminal based spreadsheet tool"
+  },
+  {
+    "repo": "shanselman/winget-tui",
+    "branch": "main",
+    "language": "Rust",
+    "description": "A terminal UI for Windows Package Manager (winget) - search, install, upgrade, and manage packages"
+  },
+  {
+    "repo": "BuilderIO/mitosis",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Write components once, run everywhere. Compiles to React, Vue, Qwik, Solid, Angular, Svelte, and more."
+  },
+  {
+    "repo": "OpenDriveLab/WorldEngine",
     "branch": "main",
     "language": "Python",
-    "description": "Detect, count, and track truck traffic on any highway on Earth using nothing but free Sentinel-2 imagery and a browser."
+    "description": "WorldEngine: Towards the Era of Post-Training for Physical AI"
+  },
+  {
+    "repo": "wojtczyk/trust",
+    "branch": "main",
+    "language": "Rust",
+    "description": "TRUST – Coding Rust like it's 1989"
   },
   {
     "repo": "zju3dv/Scal3R",
@@ -84,63 +60,87 @@
     "description": "[CVPR 2026 (Highlight)] Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction"
   },
   {
-    "repo": "ciroxcode/Tomodachi-Life-Living-in-the-Dream-PC-Edition",
-    "branch": "main",
-    "language": "C++",
-    "description": "Tomodachi Life Living in the Dream PC Edition brings the popular life simulation game to Windows. Create Miis, build friendships and relationships, and enjoy funny everyday moments on your own island. Optimized for modern PCs with widescreen support, smooth performance and relaxing gameplay."
-  },
-  {
-    "repo": "WebAssembly/spec",
-    "branch": "main",
-    "language": "WebAssembly",
-    "description": "WebAssembly specification, reference interpreter, and test suite."
-  },
-  {
-    "repo": "HKUDS/CatchMe",
+    "repo": "chefkannofriend-source/lcb-baker-agent",
     "branch": "main",
     "language": "Python",
-    "description": "CatchMe: Make Your AI Agents Truly Personal"
+    "description": "Claude Code subagent for pastry recipe lookup and Baker's Percentage calculation"
   },
   {
-    "repo": "said-ohamouddou/LIDARLearn",
+    "repo": "MME-Benchmarks/Video-MME-v2",
     "branch": "main",
     "language": "Python",
-    "description": "LIDARLearn: A Unified Deep Learning Library for 3D Point Cloud Classification, Segmentation, and Self-Supervised Representation Learning"
+    "description": "Video-MME-v2: Towards the Next Stage in Benchmarks for Comprehensive Video Understanding"
   },
   {
-    "repo": "antirez/tgterm",
-    "branch": "main",
-    "language": "C",
-    "description": "Control your MacOS terminals via Telegram, for fun coding agents interaction and profit"
-  },
-  {
-    "repo": "jgarzik/botmaker",
+    "repo": "win4r/lossless-claw-enhanced",
     "branch": "main",
     "language": "TypeScript",
-    "description": "UI/app to Create containerized OpenClaw bots"
+    "description": "Fork of Martian-Engineering/lossless-claw with CJK-aware token estimation"
   },
   {
-    "repo": "areofyl/fetch",
+    "repo": "Salomondiei08/oh-my-hermes",
     "branch": "main",
-    "language": "C",
-    "description": "An animated 3D fetch tool for your terminal. Takes your distro's ASCII logo, turns it into a spinning 3D object, and displays system info alongside it."
+    "language": "Shell",
+    "description": "An opinionated workflow layer for building, shipping, and operating apps with Hermes Agent"
   },
   {
-    "repo": "vanroon/Blox-Fruits-Dragon-Update-Auto-Farm-Script-2026-Master",
+    "repo": "fikrikarim/parlor",
+    "branch": "main",
+    "language": "HTML",
+    "description": "On-device, real-time multimodal AI. Have natural voice and vision conversations with an AI that runs entirely on your machine. Powered by Gemma 4 E2B and Kokoro."
+  },
+  {
+    "repo": "huggingface/peft",
     "branch": "main",
     "language": "Python",
-    "description": "Blox Fruits Dragon Update 2026 trainer with auto farm, ESP, auto raid, and more. The Master version offers enhanced performance and reliability."
+    "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning."
   },
   {
-    "repo": "rebane2001/xikipedia",
-    "branch": "mane",
-    "language": "HTML",
-    "description": "Wikipedia as a social media feed"
+    "repo": "jnsahaj/gazectl",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Head tracking display focus switcher for macOS"
   },
   {
-    "repo": "mcjavarp/Manager2026",
+    "repo": "imxv/Pretty-mermaid-skills",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "To provide AI with Mermaid chart rendering capability, supporting both SVG and ASCII output formats"
+  },
+  {
+    "repo": "Juwluuu/Subnautica-2-Release",
     "branch": "main",
     "language": "C++",
-    "description": "Free IDM. Browser integration, Chrome extension, Firefox addon, Edge module. Download accelerator, segment downloading, resume capability, scheduler. Video grabber, stream detector, batch download. Trial reset, registry cleaner, site analyzer, grabber guide, portable, dark mode."
+    "description": "Subnautica 2: Early Access release, Have Multiplayer 4-player co-op multiplayer, Planet Zazura exploration, DNA BioMod system, Tadpole modular submersible, new Leviathans list, CICADA crash site lore. Xbox Game Pass, Steam preload, base building blueprints, ocean currents, crafting recipes"
+  },
+  {
+    "repo": "LedgerHQ/ledger-live",
+    "branch": "develop",
+    "language": "JavaScript",
+    "description": "Mono-repository for packages related to Ledger Live and its JavaScript ecosystem."
+  },
+  {
+    "repo": "go-gorm/gorm",
+    "branch": "master",
+    "language": "Go",
+    "description": "The fantastic ORM library for Golang, aims to be developer friendly"
+  },
+  {
+    "repo": "software-mansion/react-native-screens",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Native navigation primitives for your React Native app."
+  },
+  {
+    "repo": "solana-labs/solana-program-library",
+    "branch": "master",
+    "language": "Rust",
+    "description": "A collection of Solana programs maintained by Solana Labs"
+  },
+  {
+    "repo": "dtnewman/burn-baby-burn",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Be the most productive engineer on your team 🚀🚀🚀"
   }
 ]
