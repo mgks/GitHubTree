@@ -1268,6 +1268,10 @@ input {
     cursor: default;
 }
 
+.t-name.file {
+    cursor: pointer;
+}
+
 /* Responsive Grid for Small Screens */
 @media (max-width: 768px) {
     .toolbar {
