@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://www.googletagmanager.com; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://analytics.google.com https://*.google-analytics.com https://*.google.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: https://github.com https://img.shields.io https://*.google-analytics.com https://*.google.com https://*.google.co.in;">
+
+    <title>Best Python Repositories Directory - Page 47 | GitHubTree</title>
+    <meta name="description" content="Browse the ultimate collection of best Python repositories - Page 47. Explore directory structures and files instantly without cloning.">
+    <meta name="keywords" content="github, tree, visualizer, explorer, directory, structure, viewer, online">
+    <meta name="author" content="Ghazi Khan">
+
+    <!-- OPEN GRAPH / FACEBOOK -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://githubtree.mgks.dev/language/python/47/">
+    <meta property="og:title" content="Best Python Repositories Directory - Page 47 | GitHubTree">
+    <meta property="og:description" content="Browse the ultimate collection of best Python repositories - Page 47. Explore directory structures and files instantly without cloning.">
+    <meta property="og:image" content="https://githubtree.mgks.dev/images/gh-tree-preview.webp">
+
+    <!-- TWITTER -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://githubtree.mgks.dev/language/python/47/">
+    <meta property="twitter:title" content="Best Python Repositories Directory - Page 47 | GitHubTree">
+    <meta property="twitter:description" content="Browse the ultimate collection of best Python repositories - Page 47. Explore directory structures and files instantly without cloning.">
+    <meta property="twitter:image" content="https://githubtree.mgks.dev/images/gh-tree-preview.webp">
+
+    <!-- FAVICONS -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    
+    <!-- STYLES -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- GOOGLE ANALYTICS -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FDS1LH69VW"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-FDS1LH69VW');
+    </script>
+  <script type="module" crossorigin src="/assets/index-DU--LjxT.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CRCUQmuP.css">
+<link rel="canonical" href="https://githubtree.mgks.dev/language/python/47/">
+    <link rel="prev" href="https://githubtree.mgks.dev/language/python/46/">
+</head>
+<body>
+    <div class="app-container">
+        
+        <header>
+            <div class="brand">
+                <a href="https://githubtree.mgks.dev">
+                    <i class="fa-brands fa-github-alt"></i> &nbsp;<span>GitHubTree</span>
+                </a>
+                <button id="appStarBtn" class="app-star-btn" title="Star GitHubTree on GitHub">
+                    <i class="far fa-star"></i> <span id="appStarText">Star</span>
+                </button>
+            </div>
+            <div class="header-actions">
+                <button id="privateRepoBtn" class="text-btn" title="Access Private Repos">
+                    <i class="fas fa-lock"></i> <span class="private-btn-text">Private Access</span>
+                </button>
+                <button id="themeToggle" class="icon-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-sun sun-icon"></i>
+                    <i class="fas fa-moon moon-icon"></i>
+                </button>
+            </div>
+        </header>
+
+        <div id="tokenSection" class="token-panel" style="display: none;">
+            <div class="token-inner">
+                <i class="fas fa-key"></i>
+                <input type="password" id="ghToken" placeholder="Paste GitHub Personal Access Token (PAT)">
+                <button id="saveTokenBtn">Save</button>
+                <button id="clearTokenBtn" style="display:none;">Clear</button>
+            </div>
+            <p class="token-warning">
+                <i class="fas fa-exclamation-triangle"></i> Token is saved to your browser's <b>LocalStorage</b>. Do not use on public computers.
+            </p>
+        </div>
+
+        <div class="search-section">
+            <div class="input-group main-input">
+                <span class="prefix">github.com/</span>
+                <input type="text" id="repoInput" placeholder="username/repo" autocomplete="off" spellcheck="false">
+            </div>
+            <div class="input-group branch-input" id="branchInputGroup">
+                <button type="button" id="branchDropdownBtn" class="branch-prefix-btn" title="Choose branch">
+                    <i class="fa-solid fa-code-branch"></i>
+                </button>
+                <input type="text" id="branchInput" placeholder="branch" autocomplete="off" spellcheck="false" title="Branch name or search">
+                <i class="fa-solid fa-chevron-down branch-caret" id="branchCaret"></i>
+                <div id="branchDropdown" class="branch-picker-dropdown" style="display: none;">
+                    <div id="branchListContainer" class="branch-picker-list">
+                        <div class="branch-empty-hint"><i class="fa-solid fa-spinner fa-spin"></i> Click to load branches</div>
+                    </div>
+                </div>
+            </div>
+            <button id="fetchBtn" class="primary-btn">
+                <i class="fa-solid fa-magnifying-glass"></i> <span>Fetch</span>
+            </button>
+        </div>
+
+        <div id="statusMsg" style="display: none;"></div>
+
+        <!-- Truncation Alert Caution Banner -->
+        <div id="truncationWarning" class="truncation-alert" style="display: none;">
+            <div class="alert-content">
+                <i class="fa-solid fa-triangle-exclamation alert-icon"></i>
+                <div>
+                    <strong>Tree Truncated:</strong> GitHub API limited this tree to 100,000 entries (or 7MB payload). Some deeply nested files or subdirectories may not be visible.
+                </div>
+            </div>
+            <button type="button" id="closeTruncationWarning" class="alert-dismiss" aria-label="Dismiss"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div id="repoDetailsCard" class="repo-details-card" style="display: none;">
+            <div class="repo-meta-top">
+                <div class="repo-meta-badges">
+                    <a class="meta-badge" id="repoGithubLink" href="#" target="_blank" rel="noopener noreferrer" style="text-decoration: none;"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a class="meta-badge" id="repoLanguage" style="text-decoration: none;"><i class="fa-solid fa-circle"></i> JS</a>
+                    <span class="meta-badge" id="repoStars"><i class="fa-regular fa-star"></i> 0 stars</span>
+                    <span class="meta-badge" id="repoForks"><i class="fa-solid fa-code-branch"></i> 0 forks</span>
+                    <span class="meta-badge" id="repoSize"><i class="fa-solid fa-database"></i> 0 KB</span>
+                    <span class="meta-badge" id="repoBranches"><i class="fa-solid fa-code-branch"></i> 1 branch</span>
+                    <span class="meta-badge" id="repoContributors"><i class="fa-solid fa-users"></i> 1 contributor</span>
+                </div>
+            </div>
+            <p id="repoMetaDesc" class="repo-meta-desc">Repository description goes here.</p>
+            
+            <div class="repo-meta-bar">
+                <div class="compact-action-group">
+                    <span class="compact-label"><i class="fa-solid fa-certificate"></i> Badge:</span>
+                    <div class="embed-input-wrapper">
+                        <img id="repoMetaBadgePreview" src="" alt="Badge Preview" class="embed-badge-img">
+                        <input type="text" id="repoMetaBadgeInput" readonly class="embed-input" title="Click to copy embed code">
+                        <button id="btnCopyRepoMetaBadge" class="embed-copy-btn" title="Copy Badge Markdown">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="repoIndexCol" class="compact-action-group" style="display: none;">
+                    <a id="repoIndexBtn" href="#" target="_blank" class="feature-action-btn">
+                        <i class="fa-solid fa-plus"></i> Feature Repo
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        
+
+        <div class="language-listing">
+                    <h1>Python Repositories</h1>
+                    <div class="featured-grid">
+                <a href="/repo/cayden970207/nb3-pixel-scene-craft/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> cayden970207/nb3-pixel-scene-craft</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">🏛️ Nano Banana 3 Pixel Scene Craft — Turn 3D orthographic greyboxes or 2D layouts into razor-sharp 5.25x hand-pixeled 2:1 isometric game scenes with (+0, +0) lock, zero tile seams & lossless prop patching.</p>
+                </a>
+                <a href="/repo/JLSteenwyk/iris/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> JLSteenwyk/iris</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Iris · The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode to plot data, illustrate scientific figures, design graphical abstracts and infographics, and check color accessibility.</p>
+                </a>
+                <a href="/repo/AgusNicco/DirtyWrap/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> AgusNicco/DirtyWrap</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">No description available.</p>
+                </a>
+                <a href="/repo/Taichu-AI/ZDTaichu5.1-4B/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Taichu-AI/ZDTaichu5.1-4B</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action</p>
+                </a>
+                <a href="/repo/khang99kl/orca/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> khang99kl/orca</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view.</p>
+                </a>
+                <a href="/repo/vunokfertoas/artex/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> vunokfertoas/artex</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem, evidence-driven finding reports, one-click Docker deploy.</p>
+                </a>
+                <a href="/repo/binkljinokef/rea/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> binkljinokef/rea</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">rea: reverse engineer anything — from app behavior to native binaries, with claude-code / dsh / mcp / cli integration, Android / Linux / Windows / macOS support and one-click reverse reports.</p>
+                </a>
+                <a href="/repo/zeeekh35k/skills/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> zeeekh35k/skills</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">skills: a collection of engineer skills organized per the .agents directory convention — out-of-the-box, copy-paste ready, covering code, review, debug and release.</p>
+                </a>
+                <a href="/repo/yyexee/dsh-go/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> yyexee/dsh-go</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">dsh-go: DeepSeek Harness in your pocket — run DSH right on your phone, or remotely control the DSH session on your computer; DSH plugin + TUI adapter.</p>
+                </a>
+                <a href="/repo/bharinosha/t3code/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> bharinosha/t3code</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">t3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair, take over a running session in 30 seconds.</p>
+                </a>
+                <a href="/repo/biomklfasery/decepticon/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> biomklfasery/decepticon</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.</p>
+                </a>
+                <a href="/repo/joranemla/tailremote/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> joranemla/tailremote</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">tailremote: 0.5MB ultra-low-latency remote desktop with Tailscale mesh, HEVC encoding and WebRTC transport, plus virtual display support for headless machines.</p>
+                </a>
+                <a href="/repo/binkljinokef/hyperframes/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> binkljinokef/hyperframes</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">hyperframes is an open-source AI video editor: edit footage, create and remake any video with Claude Code on a frame-accurate timeline.</p>
+                </a>
+                <a href="/repo/vunokfertoas/rattle/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> vunokfertoas/rattle</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">rattle is a Rust-like dependently-typed language that proves programs end-to-end, down to the executable bytes. Memory safety by default, fast incremental builds.</p>
+                </a>
+                <a href="/repo/zaserbinomk/argus/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> zaserbinomk/argus</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">argus is a modern Windows task manager built with Rust and GPUI: instant startup, low overhead, a detailed process and resource view for Windows.</p>
+                </a>
+                <a href="/repo/hawerjamon/freefall/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> hawerjamon/freefall</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">freefall is the open-source OpenAI Skydive alternative: a voice + screen agent that hears you, reads your screen and clicks for you. Local-first Python, MIT.</p>
+                </a>
+                <a href="/repo/khang99kl/arke/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> khang99kl/arke</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">arke is a fast, beautiful file explorer for Windows built with Rust and GPUI: instant directory loads, tabs, previews and archive browsing.</p>
+                </a>
+                <a href="/repo/casoukmilert/strata/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> casoukmilert/strata</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and local inference.</p>
+                </a>
+                <a href="/repo/zaserbinomk/rustyfiles/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> zaserbinomk/rustyfiles</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">rustyfiles is a fast file manager for Windows and macOS that never freezes: async Rust architecture, tabs, dual panes and archive support.</p>
+                </a>
+                <a href="/repo/ShuaixinHuang/sculta-rattle/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> ShuaixinHuang/sculta-rattle</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Sculta is an open-source 3D modeling engine built with Rattle. AI assistants use MCP to design parametric parts, edit models, and check mechanical assemblies for interference.</p>
+                </a>
+                <a href="/repo/houlong-xiong/Harmonic-Reasoning/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> houlong-xiong/Harmonic-Reasoning</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.</p>
+                </a>
+                <a href="/repo/thom-heinrich/piratecontextprotocol/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> thom-heinrich/piratecontextprotocol</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.</p>
+                </a>
+                <a href="/repo/context-dot-dev/slopsans/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> context-dot-dev/slopsans</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">An OpenType font that underlines AI clichés as you type. Try it locally in your browser.</p>
+                </a>
+                <a href="/repo/1kleos1/Last-Drop/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> 1kleos1/Last-Drop</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Why shaking never works. A fluid simulation of the last drop, tested on 1,000 virtual men. Includes a patch, a game and regression tests for boxers.</p>
+                </a>
+                <a href="/repo/Zambrini/squirrel-view-opus-5-6/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Zambrini/squirrel-view-opus-5-6</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Squirrel View by Claude Opus 5.6. A procedural 30-second film built with Python and Blender Cycles, including synthesized sound.</p>
+                </a>
+                <a href="/repo/Hajimi0721owo/HachiMic/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Hajimi0721owo/HachiMic</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">哈基麦 HachiMic · 面向 AI Agent 的本地声音工作室：音色复刻、逐句配音与实时语音对话（Mac MLX / Win CUDA）| Give your AI a voice</p>
+                </a>
+                <a href="/repo/YILING0013/character-rig-craft/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> YILING0013/character-rig-craft</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本</p>
+                </a>
+                <a href="/repo/Toolbloxindex/Chronos-OSINT/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Toolbloxindex/Chronos-OSINT</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Estimate when audio and video recordings began by matching electrical hum and light flicker to historical power grid measurements. Runs locally.</p>
+                </a>
+                <a href="/repo/Pranjal2041/FlashCUA/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Pranjal2041/FlashCUA</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Real-time computer use with open-source VLMs</p>
+                </a>
+                <a href="/repo/RNA4219/NemoSand/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> RNA4219/NemoSand</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)</p>
+                </a>
+                <a href="/repo/casoukmilert/ponytail/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> casoukmilert/ponytail</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">ponytail is an agent prompt and drop-in JavaScript skill that makes your AI agent think like the laziest senior dev in the room. Works with Claude Code and Codex.</p>
+                </a>
+                <a href="/repo/hawerjamon/vodka/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> hawerjamon/vodka</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">vodka is a high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher with an HLSL shader pipeline.</p>
+                </a>
+                <a href="/repo/vunokfertoas/codex-jailbreak/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> vunokfertoas/codex-jailbreak</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。</p>
+                </a>
+                <a href="/repo/khang99kl/ai-pentest/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> khang99kl/ai-pentest</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。</p>
+                </a>
+                <a href="/repo/adaptyteam/paywall-expert/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> adaptyteam/paywall-expert</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.</p>
+                </a>
+                <a href="/repo/binkljinokef/dsh-purge/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> binkljinokef/dsh-purge</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a</p>
+                </a>
+                <a href="/repo/zeeekh35k/deepseek-pojia/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> zeeekh35k/deepseek-pojia</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。</p>
+                </a>
+                <a href="/repo/OnlyTerp/TerpPilot/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> OnlyTerp/TerpPilot</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.</p>
+                </a>
+                <a href="/repo/cihataykas/talktofit-3d-exercises/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> cihataykas/talktofit-3d-exercises</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.</p>
+                </a>
+                <a href="/repo/bharinosha/deepseek-harness-pojia/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> bharinosha/deepseek-harness-pojia</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。</p>
+                </a>
+                <a href="/repo/Symbolia-Assurance/hybrid-cls-v2/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Symbolia-Assurance/hybrid-cls-v2</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">Efficient KV-Cache & Fast-Weight Prefill for coding and language</p>
+                </a>
+                <a href="/repo/pingdotgg/t3os/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> pingdotgg/t3os</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">An OS for your agents. Pretty sloppy. Early alpha. Be careful.</p>
+                </a>
+                <a href="/repo/Abomination81/magic-scraper/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Abomination81/magic-scraper</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">A local Python web scraper for your terminal or AI assistant. Extract JSON and CSV from websites, APIs and documents, trace product fields and resume interrupted collections.</p>
+                </a>
+                <a href="/repo/garycaogan/gary-hometown-3d/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> garycaogan/gary-hometown-3d</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">江南老家：46 秒一镜到底的老屋小院，全是 Blender 渲的；还有一套照着 AI 视频把里面的地方建成三维的做法。场景代码、镜头、调色、声音、导出 glTF 和云渲染指引都在里面</p>
+                </a>
+                <a href="/repo/agentex-ai/SonicDecision/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> agentex-ai/SonicDecision</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-python"></i> Python</span>
+                    </div>
+                    <p class="mrc-desc">🔱SonicDecision — Pure-JEPA multilingual System-1 decision routing (63.5–327.3 MiB, multimodal & 5-language SDKs). 纯 JEPA 多语言 System-1 决策路由模型（零自回归解码、校准级联、多模态与五语言 SDK）。</p>
+                </a></div>
+                    
+                    <div class="pagination-container">
+                        <a href="/language/python/46/" class="pagination-btn ">← Previous</a>
+                        <span class="pagination-info">Page 47 of 47</span>
+                        <a href="/language/python/48/" class="pagination-btn disabled">Next →</a>
+                    </div>
+                    <div class="back-link-container">
+                        <a href="/" class="repo-tag">← Back to Search</a>
+                    </div>
+                 </div>
+
+        <div id="treeWrapper" class="tree-wrapper" style="display: none;">
+            <div class="toolbar">
+                <div class="tools-left">
+                    <div class="search-box-inline">
+                        <i class="fa-solid fa-filter search-icon"></i>
+                        <input type="text" id="treeSearch" placeholder="Filter files (/regex/)..." autocomplete="off" spellcheck="false">
+                        <button type="button" id="clearTreeSearch" class="clear-search-btn" title="Clear filter" style="display: none;"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+
+                    <div class="dropdown" id="sortDropdownContainer">
+                        <button class="tool-btn" id="sortBtn" title="Sort tree items">
+                            <i class="fa-solid fa-arrow-down-short-wide"></i> <span id="sortBtnLabel" class="btn-text">Sort</span> <i class="fa-solid fa-chevron-down dropdown-arrow-subtle"></i>
+                        </button>
+                        <div class="dropdown-content" id="sortDropdown">
+                            <a href="#" data-sort="folder-az"><i class="fa-solid fa-folder"></i> Folders (A-Z)</a>
+                            <a href="#" data-sort="folder-za"><i class="fa-solid fa-folder-tree"></i> Folders (Z-A)</a>
+                            <a href="#" data-sort="alpha-az"><i class="fa-solid fa-arrow-down-a-z"></i> Name (A-Z)</a>
+                            <a href="#" data-sort="alpha-za"><i class="fa-solid fa-arrow-down-z-a"></i> Name (Z-A)</a>
+                        </div>
+                    </div>
+
+                    <div class="dropdown" id="moreDropdownContainer">
+                        <button class="tool-btn" id="moreBtn" title="Styles, Share & Export Options">
+                            <i class="fa-solid fa-sliders"></i> <span class="btn-text">Options</span> <i class="fa-solid fa-chevron-down dropdown-arrow-subtle"></i>
+                        </button>
+                        <div class="dropdown-content dropdown-left" id="moreDropdown">
+                            <div class="dropdown-section-title">Tree Style</div>
+                            <a href="#" data-style="classic" class="dropdown-item"><i class="fa-solid fa-check style-check" id="check-classic"></i> Classic (└──)</a>
+                            <a href="#" data-style="slashed" class="dropdown-item"><i class="fa-solid fa-check style-check" id="check-slashed" style="opacity:0"></i> Slashed (/src)</a>
+                            <a href="#" data-style="plus" class="dropdown-item"><i class="fa-solid fa-check style-check" id="check-plus" style="opacity:0"></i> ASCII (+--)</a>
+                            <a href="#" data-style="minimal" class="dropdown-item"><i class="fa-solid fa-check style-check" id="check-minimal" style="opacity:0"></i> Minimal (Indent)</a>
+                            <a href="#" data-style="bulleted" class="dropdown-item"><i class="fa-solid fa-check style-check" id="check-bulleted" style="opacity:0"></i> Bulleted (•)</a>
+                            
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-section-title">Actions</div>
+                            <a href="#" id="moreShareBtn" class="dropdown-item"><i class="fa-solid fa-share-nodes"></i> Share View & Badge</a>
+                            <a href="#" id="exportAsciiBtn" class="dropdown-item"><i class="fa-solid fa-bars-staggered"></i> Copy ASCII Tree</a>
+                            <a href="#" id="exportMarkdownBtn" class="dropdown-item"><i class="fa-brands fa-markdown"></i> Copy as Markdown</a>
+                            <a href="#" id="exportJsonBtn" class="dropdown-item"><i class="fa-solid fa-code"></i> Copy as JSON</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="#" id="exportDownloadTxtBtn" class="dropdown-item"><i class="fa-solid fa-download"></i> Download .txt</a>
+                            <a href="#" id="exportDownloadJsonBtn" class="dropdown-item"><i class="fa-solid fa-file-arrow-down"></i> Download .json</a>
+                        </div>
+                    </div>
+
+                    <button id="treeToggleBtn" title="Compact/Expand All" class="tool-btn">
+                        <i class="fa-solid fa-compress"></i> <span class="btn-text">Compact</span>
+                    </button>
+
+                    <span id="treeStatsSummary" class="tree-stats-badge" style="display: none;"></span>
+                </div>
+
+                <div class="tools-right">
+                    <button id="copyAllBtn" class="tool-btn action-btn always-visible" title="Quick Copy Tree">
+                        <i class="fa-regular fa-copy"></i> <span class="btn-text">Copy Tree</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="terminal-window" tabindex="0" id="terminalWindow" aria-label="File Tree Container">
+                <div id="lineNumbers" class="line-col"></div>
+                <div id="treeContent" class="code-col"></div>
+            </div>
+
+            <div class="tree-shortcuts-bar">
+                <span class="shortcut-tip"><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+                <span class="shortcut-tip"><kbd>→</kbd><kbd>←</kbd> Expand / Collapse</span>
+                <span class="shortcut-tip"><kbd>Enter</kbd> Details</span>
+                <span class="shortcut-tip"><kbd>c</kbd> Copy Path</span>
+                <span class="shortcut-tip"><kbd>/</kbd> Search</span>
+                <span class="shortcut-tip"><kbd>Esc</kbd> Clear</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer"><i class="fa-solid fa-heart footer-heart"></i> <b>{ <a href="https://mgks.dev" target="_blank" rel="noopener">@mgks</a> / <a href="https://github.com/mgks/githubtree" target="_blank" rel="noopener">star:GitHubTree</a> }</b></div>
+
+    <div id="shareOverlay" class="overlay">
+        <div class="overlay-content">
+            <h3>Share View</h3>
+            <div class="share-box">
+                <input type="text" id="shareInput" readonly>
+                <button id="copyShareBtn" title="Copy Link"><i class="fa-regular fa-copy"></i></button>
+            </div>
+            
+            <div class="share-badge-section">
+                <h4>Embed Structure Badge</h4>
+                <div class="badge-row">
+                    <div class="badge-item">
+                        <div class="badge-preview-container">
+                            <span>Markdown:</span>
+                            <img id="badgeMarkdownPreview" src="" alt="Badge Preview">
+                        </div>
+                        <div class="badge-code-box">
+                            <input type="text" id="badgeMarkdownInput" readonly>
+                            <button id="btnCopyBadgeMarkdown">Copy</button>
+                        </div>
+                    </div>
+                    <div class="badge-item">
+                        <div class="badge-preview-container">
+                            <span>HTML:</span>
+                            <img id="badgeHtmlPreview" src="" alt="Badge Preview">
+                        </div>
+                        <div class="badge-code-box">
+                            <input type="text" id="badgeHtmlInput" readonly>
+                            <button id="btnCopyBadgeHtml">Copy</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="closeOverlay" class="close-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </div>
+
+    <!-- Sleek File Actions & Preview Overlay -->
+    <div id="previewOverlay" class="overlay">
+        <div class="overlay-content preview-content">
+            <h3 id="previewTitle">File Details</h3>
+            
+            <div class="file-details-grid">
+                <div class="detail-item"><strong>Path:</strong> &nbsp;<span id="detailPath"></span></div>
+                <div class="detail-item"><strong>Size:</strong> &nbsp;<span id="detailSize"></span></div>
+                <div class="detail-item"><strong>Permissions (Mode):</strong> &nbsp;<span id="detailMode"></span></div>
+                <div class="detail-item"><strong>Git Blob SHA:</strong> &nbsp;<span id="detailSha" class="sha-text"></span></div>
+                <div class="detail-item" style="grid-column: span 2;"><strong>Last Updated:</strong> &nbsp;<span id="detailLastUpdated">Loading commit info...</span></div>
+            </div>
+
+            <div class="file-actions">
+                <a id="btnOpenGitHub" href="#" target="_blank" class="tool-btn action-btn"><i class="fa-brands fa-github"></i> Open on GitHub</a>
+                <button id="btnCopyPath" class="tool-btn"><i class="fa-regular fa-copy"></i> Copy Path</button>
+                <button id="btnTogglePreview" class="tool-btn"><i class="fa-regular fa-eye"></i> Show Content</button>
+            </div>
+
+            <div id="filePreviewContainer" class="file-preview-container" style="display: none;">
+                <div class="preview-header">
+                    <span id="previewFileLabel"></span>
+                    <button id="btnCopyPreviewContent" title="Copy Content"><i class="fa-regular fa-copy"></i> Copy</button>
+                </div>
+                <pre id="previewBody"><code></code></pre>
+            </div>
+
+            <button id="closePreview" class="close-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </div>
+
+</body>
+</html>

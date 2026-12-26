@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' https://www.googletagmanager.com; connect-src 'self' https://api.github.com https://raw.githubusercontent.com https://analytics.google.com https://*.google-analytics.com https://*.google.com; script-src 'self' 'unsafe-eval' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com; img-src 'self' data: https://github.com https://img.shields.io https://*.google-analytics.com https://*.google.com https://*.google.co.in;">
+
+    <title>Best Rust Repositories Directory - Page 13 | GitHubTree</title>
+    <meta name="description" content="Browse the ultimate collection of best Rust repositories - Page 13. Explore directory structures and files instantly without cloning.">
+    <meta name="keywords" content="github, tree, visualizer, explorer, directory, structure, viewer, online">
+    <meta name="author" content="Ghazi Khan">
+
+    <!-- OPEN GRAPH / FACEBOOK -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://githubtree.mgks.dev/language/rust/13/">
+    <meta property="og:title" content="Best Rust Repositories Directory - Page 13 | GitHubTree">
+    <meta property="og:description" content="Browse the ultimate collection of best Rust repositories - Page 13. Explore directory structures and files instantly without cloning.">
+    <meta property="og:image" content="https://githubtree.mgks.dev/images/gh-tree-preview.webp">
+
+    <!-- TWITTER -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://githubtree.mgks.dev/language/rust/13/">
+    <meta property="twitter:title" content="Best Rust Repositories Directory - Page 13 | GitHubTree">
+    <meta property="twitter:description" content="Browse the ultimate collection of best Rust repositories - Page 13. Explore directory structures and files instantly without cloning.">
+    <meta property="twitter:image" content="https://githubtree.mgks.dev/images/gh-tree-preview.webp">
+
+    <!-- FAVICONS -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    
+    <!-- STYLES -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- GOOGLE ANALYTICS -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FDS1LH69VW"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-FDS1LH69VW');
+    </script>
+  <script type="module" crossorigin src="/assets/index-DU--LjxT.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CRCUQmuP.css">
+<link rel="canonical" href="https://githubtree.mgks.dev/language/rust/13/">
+    <link rel="prev" href="https://githubtree.mgks.dev/language/rust/12/">
+    <link rel="next" href="https://githubtree.mgks.dev/language/rust/14/">
+</head>
+<body>
+    <div class="app-container">
+        
+        <header>
+            <div class="brand">
+                <a href="https://githubtree.mgks.dev">
+                    <i class="fa-brands fa-github-alt"></i> &nbsp;<span>GitHubTree</span>
+                </a>
+                <button id="appStarBtn" class="app-star-btn" title="Star GitHubTree on GitHub">
+                    <i class="far fa-star"></i> <span id="appStarText">Star</span>
+                </button>
+            </div>
+            <div class="header-actions">
+                <button id="privateRepoBtn" class="text-btn" title="Access Private Repos">
+                    <i class="fas fa-lock"></i> <span class="private-btn-text">Private Access</span>
+                </button>
+                <button id="themeToggle" class="icon-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-sun sun-icon"></i>
+                    <i class="fas fa-moon moon-icon"></i>
+                </button>
+            </div>
+        </header>
+
+        <div id="tokenSection" class="token-panel" style="display: none;">
+            <div class="token-inner">
+                <i class="fas fa-key"></i>
+                <input type="password" id="ghToken" placeholder="Paste GitHub Personal Access Token (PAT)">
+                <button id="saveTokenBtn">Save</button>
+                <button id="clearTokenBtn" style="display:none;">Clear</button>
+            </div>
+            <p class="token-warning">
+                <i class="fas fa-exclamation-triangle"></i> Token is saved to your browser's <b>LocalStorage</b>. Do not use on public computers.
+            </p>
+        </div>
+
+        <div class="search-section">
+            <div class="input-group main-input">
+                <span class="prefix">github.com/</span>
+                <input type="text" id="repoInput" placeholder="username/repo" autocomplete="off" spellcheck="false">
+            </div>
+            <div class="input-group branch-input" id="branchInputGroup">
+                <button type="button" id="branchDropdownBtn" class="branch-prefix-btn" title="Choose branch">
+                    <i class="fa-solid fa-code-branch"></i>
+                </button>
+                <input type="text" id="branchInput" placeholder="branch" autocomplete="off" spellcheck="false" title="Branch name or search">
+                <i class="fa-solid fa-chevron-down branch-caret" id="branchCaret"></i>
+                <div id="branchDropdown" class="branch-picker-dropdown" style="display: none;">
+                    <div id="branchListContainer" class="branch-picker-list">
+                        <div class="branch-empty-hint"><i class="fa-solid fa-spinner fa-spin"></i> Click to load branches</div>
+                    </div>
+                </div>
+            </div>
+            <button id="fetchBtn" class="primary-btn">
+                <i class="fa-solid fa-magnifying-glass"></i> <span>Fetch</span>
+            </button>
+        </div>
+
+        <div id="statusMsg" style="display: none;"></div>
+
+        <!-- Truncation Alert Caution Banner -->
+        <div id="truncationWarning" class="truncation-alert" style="display: none;">
+            <div class="alert-content">
+                <i class="fa-solid fa-triangle-exclamation alert-icon"></i>
+                <div>
+                    <strong>Tree Truncated:</strong> GitHub API limited this tree to 100,000 entries (or 7MB payload). Some deeply nested files or subdirectories may not be visible.
+                </div>
+            </div>
+            <button type="button" id="closeTruncationWarning" class="alert-dismiss" aria-label="Dismiss"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div id="repoDetailsCard" class="repo-details-card" style="display: none;">
+            <div class="repo-meta-top">
+                <div class="repo-meta-badges">
+                    <a class="meta-badge" id="repoGithubLink" href="#" target="_blank" rel="noopener noreferrer" style="text-decoration: none;"><i class="fa-brands fa-github"></i> GitHub</a>
+                    <a class="meta-badge" id="repoLanguage" style="text-decoration: none;"><i class="fa-solid fa-circle"></i> JS</a>
+                    <span class="meta-badge" id="repoStars"><i class="fa-regular fa-star"></i> 0 stars</span>
+                    <span class="meta-badge" id="repoForks"><i class="fa-solid fa-code-branch"></i> 0 forks</span>
+                    <span class="meta-badge" id="repoSize"><i class="fa-solid fa-database"></i> 0 KB</span>
+                    <span class="meta-badge" id="repoBranches"><i class="fa-solid fa-code-branch"></i> 1 branch</span>
+                    <span class="meta-badge" id="repoContributors"><i class="fa-solid fa-users"></i> 1 contributor</span>
+                </div>
+            </div>
+            <p id="repoMetaDesc" class="repo-meta-desc">Repository description goes here.</p>
+            
+            <div class="repo-meta-bar">
+                <div class="compact-action-group">
+                    <span class="compact-label"><i class="fa-solid fa-certificate"></i> Badge:</span>
+                    <div class="embed-input-wrapper">
+                        <img id="repoMetaBadgePreview" src="" alt="Badge Preview" class="embed-badge-img">
+                        <input type="text" id="repoMetaBadgeInput" readonly class="embed-input" title="Click to copy embed code">
+                        <button id="btnCopyRepoMetaBadge" class="embed-copy-btn" title="Copy Badge Markdown">
+                            <i class="fa-regular fa-copy"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div id="repoIndexCol" class="compact-action-group" style="display: none;">
+                    <a id="repoIndexBtn" href="#" target="_blank" class="feature-action-btn">
+                        <i class="fa-solid fa-plus"></i> Feature Repo
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        
+
+        <div class="language-listing">
+                    <h1>Rust Repositories</h1>
+                    <div class="featured-grid">
+                <a href="/repo/New-tree07/arturia-efx-refract/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> New-tree07/arturia-efx-refract</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">For producers and sound designers, Arturia Efx Refract is the plugin that splits, pitches, and recombines audio into layered modulation effects.</p>
+                </a>
+                <a href="/repo/fadiegorov1/tracktion-f-em/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> fadiegorov1/tracktion-f-em</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Tracktion F Em is the company's FM synthesis instrument for Windows producers, combining operator-level control with a modulated feedback architecture for building metallic and percussive sounds.</p>
+                </a>
+                <a href="/repo/Okihu71/tracktion-waveform-13-free/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Okihu71/tracktion-waveform-13-free</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Edits multitrack audio with recording, MIDI and mixing tools in the Windows desktop DAW Tracktion Waveform 13 Free.</p>
+                </a>
+                <a href="/repo/PramodChavez6/soundiron-emotional-piano/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> PramodChavez6/soundiron-emotional-piano</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Samples and maps felt-damper grand piano notes into playable patches for Kontakt on Windows with Soundiron Emotional Piano.</p>
+                </a>
+                <a href="/repo/tusharhub7/cyberlink-photodirector-365/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> tusharhub7/cyberlink-photodirector-365</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">For photo editors who want quick fixes, CyberLink PhotoDirector 365 is the app that corrects exposure, color, and blemishes using AI-assisted tools.</p>
+                </a>
+                <a href="/repo/Daniel-dutta/topaz-jpeg-to-raw-ai/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Daniel-dutta/topaz-jpeg-to-raw-ai</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Topaz Jpeg To Raw Ai is an image converter that turns JPEG photos into RAW files for editing on Windows.</p>
+                </a>
+                <a href="/repo/SyncDeploySea/toontrack-rock-foundry-sdx/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> SyncDeploySea/toontrack-rock-foundry-sdx</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Toontrack Rock Foundry Sdx; drum sample expansion for the Windows desktop; raw room kits, processed shell layers and mixer presets. Rock and metal producers.</p>
+                </a>
+                <a href="/repo/WindLabs66/vienna-symphonic-library-vienna-instruments-pro/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> WindLabs66/vienna-symphonic-library-vienna-instruments-pro</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Vienna Instruments Pro is a sample player and virtual instrument engine for Windows. Supports custom instrument matrix editing, real-time cell crossfading and multi-timbral patch management.</p>
+                </a>
+                <a href="/repo/Codjua59/vmix-hd/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Codjua59/vmix-hd</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Vmix HD is a live production and streaming suite for Windows, built for multi-camera switching with real-time video mixing and built-in recording.</p>
+                </a>
+                <a href="/repo/Wijaya-stanislav/tunecore-desktop/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Wijaya-stanislav/tunecore-desktop</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Tunecore Desktop is a music distribution client for releasing tracks to streaming stores from Windows. Supports release creation, store delivery scheduling, and royalty and sales reporting.</p>
+                </a>
+                <a href="/repo/cloudleafscript04/output-rev-x-loops/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> cloudleafscript04/output-rev-x-loops</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Output Rev X Loops; loop and sample library for hip hop production; royalty-free loops, one-shot drum hits and MIDI patterns. Producers and beatmakers.</p>
+                </a>
+                <a href="/repo/Christinegunes/magix-spectralayers-pro-11/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Christinegunes/magix-spectralayers-pro-11</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Magix Spectralayers Pro 11 is an audio editing and spectral repair application for Windows. Supports spectral editing, unmixing into stems, and time stretching with high quality resynthesis.</p>
+                </a>
+                <a href="/repo/CarlRoberts19/soundiron-venus-symphonic-women-s-choir/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> CarlRoberts19/soundiron-venus-symphonic-women-s-choir</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Soundiron Venus Symphonic Women's Choir; sampled soprano and alto choir virtual instrument for Windows; vowel morphing legato, true stereo convolution and phrase playback. Film and game composers.</p>
+                </a>
+                <a href="/repo/Dutta-yogesh/movavi-video-converter-2025-premium/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Dutta-yogesh/movavi-video-converter-2025-premium</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Movavi Video Converter 2025 Premium is a video conversion app for Windows. Supports 180+ input formats, batch conversion and lossless codec trimming.</p>
+                </a>
+                <a href="/repo/Danielapatel57/phase-one-capture-one-pro-25/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Danielapatel57/phase-one-capture-one-pro-25</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Phase One Capture One Pro 25 is a RAW photo editor and tethered capture tool for Windows. Supports tethered shooting, session-based workflow and color grading with layers.</p>
+                </a>
+                <a href="/repo/Saurabhdesign6/ardour-8/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Saurabhdesign6/ardour-8</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Edits and mixes professional multitrack audio with flexible routing and plugin support in the Windows desktop DAW Ardour 8.</p>
+                </a>
+                <a href="/repo/vargasbhavesh838/eastwest-fab-four/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> vargasbhavesh838/eastwest-fab-four</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Eastwest Fab Four; Beatles-style virtual instrument for Windows desktop; four-piece drum kit emulation, vintage guitar and bass tones, and period-accurate microphone and amp models. Songwriters and producers recreating 1960s arrangements.</p>
+                </a>
+                <a href="/repo/shan-sanchez/eastwest-voices-of-soul/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> shan-sanchez/eastwest-voices-of-soul</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Eastwest Voices Of Soul is a soul and gospel vocal sample library for music production on Windows. Includes lead vocal phrases, ad-lib and harmony multisamples, and word-building patches.</p>
+                </a>
+                <a href="/repo/mergesun2005/arturia-efx-fragments/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> mergesun2005/arturia-efx-fragments</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">For sound designers and electronic musicians, Arturia Efx Fragments is the granular effect plugin that reshapes samples into evolving textures and rhythmic grains.</p>
+                </a>
+                <a href="/repo/openai/jillclimb/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> openai/jillclimb</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.</p>
+                </a>
+                <a href="/repo/qybaihe/skyphone/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> qybaihe/skyphone</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.</p>
+                </a>
+                <a href="/repo/Piwqust/BoltTorrent/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Piwqust/BoltTorrent</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">A fast BitTorrent client for Windows and macOS, with what qBittorrent users are used to, its Web API included. Two looks, Rust engine, native GPU window. As an extra: seeding your own torrents only through your VPN, with a kill switch.</p>
+                </a>
+                <a href="/repo/kdrcoding/bmw-headunit-carplay/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> kdrcoding/bmw-headunit-carplay</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">NBT CarPlay: free Windows app that installs Apple CarPlay and Android Auto on BMW iDrive head units: CIC, NBT, NBT EVO (iDrive 5/6), EntryNav2, plus SSH unlock and extra apps for iDrive 7/8. Made by esysmax.com</p>
+                </a>
+                <a href="/repo/ftooling/fcode/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> ftooling/fcode</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm</p>
+                </a>
+                <a href="/repo/HeroesLament/newmodem/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> HeroesLament/newmodem</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Rust 5G NR phone (UE) for the ESP32-S3, an iteration on NoModem</p>
+                </a>
+                <a href="/repo/GloriousEggroll/openbnet/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> GloriousEggroll/openbnet</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Open source battle.net client for Linux. Not affiliated with Blizzard Ent.</p>
+                </a>
+                <a href="/repo/Sujalx77/Rustyrar/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Sujalx77/Rustyrar</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2</p>
+                </a>
+                <a href="/repo/erfanzar/inferrax/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> erfanzar/inferrax</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM</p>
+                </a>
+                <a href="/repo/storytold/boxcraft/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> storytold/boxcraft</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">A Rust virtual machine manager with a Craft interface, guided OS setup and native virtualization.</p>
+                </a>
+                <a href="/repo/taylorotwell/tables/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> taylorotwell/tables</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">A native, minimal macOS spreadsheet app, inspired by Apple Notes.</p>
+                </a>
+                <a href="/repo/Watchdogitsme/Win-lite/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Watchdogitsme/Win-lite</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Lightweight native Rust replacements for Windows 11 Start Menu, Search, File Explorer, and Taskbar.</p>
+                </a>
+                <a href="/repo/ehmo/imsg/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> ehmo/imsg</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Pure-Rust iMessage protocol client, CLI, and step-by-step protocol cookbook (ADI, NAC, GSA, MME, IDS, BAA, APNs, PQ3/Tetra, MMCS, CloudKit PCS, Key Transparency)</p>
+                </a>
+                <a href="/repo/Aurum807/mi-hyperconnect-lite/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Aurum807/mi-hyperconnect-lite</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Same drop, standalone & ultra-light — native Xiaomi HyperConnect file transfer (50-60 MB/s) & clipboard sync on Windows & Linux in pure Rust, zero official binaries (~22 MB RAM). ｜ 同样的互传，彻底独立更轻盈 — 纯 Rust 原生双向互传（实测 50-60 MB/s）与剪贴板同步，零原厂依赖，常驻仅 ~22 MB。</p>
+                </a>
+                <a href="/repo/react/compiler/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> react/compiler</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Rust port of the React Compiler on top of Oxc</p>
+                </a>
+                <a href="/repo/Davidonchik/rustify/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Davidonchik/rustify</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Rustify is a music app written in Rust, making it fast and resource-efficient</p>
+                </a>
+                <a href="/repo/danielwh2/native-kit/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> danielwh2/native-kit</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.</p>
+                </a>
+                <a href="/repo/abdelrahmanwesamgad/agentaudit/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> abdelrahmanwesamgad/agentaudit</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.</p>
+                </a>
+                <a href="/repo/Muratmartins56/plugin-alliance-brainworx-bx-console-ssl-4000-e/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Muratmartins56/plugin-alliance-brainworx-bx-console-ssl-4000-e</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Plugin Alliance Brainworx bx Console SSL 4000 E; analog console channel strip emulation for Windows desktop; EQ bands, dynamics section, bus compression. Mix engineers.</p>
+                </a>
+                <a href="/repo/mergedataold/synapse-audio-dune-4/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> mergedataold/synapse-audio-dune-4</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Synthesizes wavetable and virtual analog tones with dual-layer oscillators and modulation matrices in the Windows synthesizer Synapse Audio Dune 4.</p>
+                </a>
+                <a href="/repo/Marie4403/softube-tape-echoes/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Marie4403/softube-tape-echoes</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Softube Tape Echoes is an audio plug-in that recreates vintage tape delay hardware for use in DAW mixes on Windows and Mac.</p>
+                </a>
+                <a href="/repo/malhotradarya/chatdev/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> malhotradarya/chatdev</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain workflows and task decomposition for building apps. Developers and AI researchers.</p>
+                </a>
+                <a href="/repo/nadezhdabutler/softube-tape/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> nadezhdabutler/softube-tape</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Emulates classic studio tape saturation, compression and wow and flutter on tracks and buses in the Windows plug-in Softube Tape.</p>
+                </a>
+                <a href="/repo/birdstar48/izotope-music-production-suite-7/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> birdstar48/izotope-music-production-suite-7</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">iZotope Music Production Suite 7 is a collection of audio plugins that handles mixing, mastering, and repair work inside your digital audio workstation.</p>
+                </a>
+                <a href="/repo/AslanJeffrey1998/waldorf-largo/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> AslanJeffrey1998/waldorf-largo</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Waldorf Music ships Largo as its software wavetable synthesizer for Windows producers, with three oscillators per voice and a full modulation matrix.</p>
+                </a>
+                <a href="/repo/adityazhou/arturia-phaser-bi-tron/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> adityazhou/arturia-phaser-bi-tron</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Arturia Phaser Bi Tron brings the company's dual phaser effect to Windows, with LFO modulation and stereo phase control for guitar and synth processing.</p>
+                </a>
+                <a href="/repo/kork1998/waves-renaissance-vox/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> kork1998/waves-renaissance-vox</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Waves Renaissance Vox is a vocal processing plugin for Windows DAWs. Includes compression, gating and EQ for vocal tracks.</p>
+                </a>
+                <a href="/repo/ralphnaidu02/ik-multimedia-sampletank-4/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> ralphnaidu02/ik-multimedia-sampletank-4</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">IK Multimedia Sampletank 4 is a sample-based virtual instrument workstation for Windows. Includes 8GB sample library, 16-part multitimbral playback and onboard effects like reverb and EQ.</p>
+                </a>
+                <a href="/repo/akash-reyes15/universal-audio-galaxy-tape-echo/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> akash-reyes15/universal-audio-galaxy-tape-echo</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">For studio engineers and guitarists, Universal Audio Galaxy Tape Echo emulates vintage tape delay hardware in a plugin with authentic wobble and saturation.</p>
+                </a>
+                <a href="/repo/fursonek/smooth/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> fursonek/smooth</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">A bar, home panel, Start and window switcher for Windows 11, written in Rust</p>
+                </a>
+                <a href="/repo/perfree/deskglaze/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> perfree/deskglaze</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">No description available.</p>
+                </a>
+                <a href="/repo/danielwh2/dormer/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> danielwh2/dormer</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.</p>
+                </a>
+                <a href="/repo/ahmedpatterson2000/eventide-fission/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> ahmedpatterson2000/eventide-fission</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Eventide Fission; audio plug-in for the Windows desktop; transient splitting, envelope reshaping and stereo field control. Mix and post-production engineers.</p>
+                </a>
+                <a href="/repo/Gunesmonica86/milvus/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Gunesmonica86/milvus</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">For ML engineers building vector search, Milvus is the open-source database that stores and indexes embeddings for similarity queries.</p>
+                </a>
+                <a href="/repo/kekowalski/fireworks-ai-sdk/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> kekowalski/fireworks-ai-sdk</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">For AI engineers building generative features, Fireworks AI SDK is the toolkit that runs and fine-tunes models on Fireworks' inference platform.</p>
+                </a>
+                <a href="/repo/lewisstephanie1997/universal-audio-studer-a800/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> lewisstephanie1997/universal-audio-studer-a800</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Universal Audio Studer A800 is a tape machine emulation plugin for Windows DAWs. Includes tape saturation, head bump modeling and noise and wow/flutter controls.</p>
+                </a>
+                <a href="/repo/Arthuryadav/eventide-h3000-mkii/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Arthuryadav/eventide-h3000-mkii</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">For studio engineers, Eventide H3000 MkII is the Windows plugin that recreates the classic harmonizer's pitch shifting and delay algorithms.</p>
+                </a>
+                <a href="/repo/gilangpereira07/cherry-audio-mg-1-plus/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> gilangpereira07/cherry-audio-mg-1-plus</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Cherry Audio Mg 1 Plus is a software recreation of the Minimoog synthesizer that lets producers build and save classic analog bass and lead patches.</p>
+                </a>
+                <a href="/repo/darkonline92/waves-kramer-master-tape/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> darkonline92/waves-kramer-master-tape</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Waves Kramer Master Tape; tape saturation and analog emulation plugin for the Windows desktop; authentic reel-to-reel character, adjustable tape speed and bias, and realistic harmonic distortion.</p>
+                </a>
+                <a href="/repo/karenalekseev5/ramalama/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> karenalekseev5/ramalama</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">Ramalama is a container-based tool for running local AI models on Windows. Supports OCI model distribution, llama.cpp and vLLM inference backends, and a REST API server.</p>
+                </a>
+                <a href="/repo/Abdullah-cooper/izotope-ozone-11-elements/main/" class="mini-repo-card" style="text-decoration: none;">
+                    <div class="mrc-header">
+                        <span class="mrc-title"><i class="fa-regular fa-folder-open mrc-icon"></i> Abdullah-cooper/izotope-ozone-11-elements</span>
+                        <span class="mrc-lang"><i class="fa-solid fa-circle mrc-lang-dot lang-rust"></i> Rust</span>
+                    </div>
+                    <p class="mrc-desc">iZotope Ozone 11 Elements is a mastering effects plugin for Windows DAWs. Includes a 10-band EQ, dynamic compressor and master assistant for tonal balance.</p>
+                </a></div>
+                    
+                    <div class="pagination-container">
+                        <a href="/language/rust/12/" class="pagination-btn ">← Previous</a>
+                        <span class="pagination-info">Page 13 of 14</span>
+                        <a href="/language/rust/14/" class="pagination-btn ">Next →</a>
+                    </div>
+                    <div class="back-link-container">
+                        <a href="/" class="repo-tag">← Back to Search</a>
+                    </div>
+                 </div>
+
+        <div id="treeWrapper" class="tree-wrapper" style="display: none;">
+            <div class="toolbar">
+                <div class="tools-left">
+                    <div class="search-box-inline">
+                        <i class="fa-solid fa-filter search-icon"></i>
+                        <input type="text" id="treeSearch" placeholder="Filter files (/regex/)..." autocomplete="off" spellcheck="false">
+                        <button type="button" id="clearTreeSearch" class="clear-search-btn" title="Clear filter" style="display: none;"><i class="fa-solid fa-xmark"></i></button>
+                    </div>
+
+                    <div class="dropdown" id="sortDropdownContainer">
+                        <button class="tool-btn" id="sortBtn" title="Sort tree items">
+                            <i class="fa-solid fa-arrow-down-short-wide"></i> <span id="sortBtnLabel" class="btn-text">Sort</span> <i class="fa-solid fa-chevron-down dropdown-arrow-subtle"></i>
+                        </button>
+                        <div class="dropdown-content" id="sortDropdown">
+                            <a href="#" data-sort="folder-az"><i class="fa-solid fa-folder"></i> Folders (A-Z)</a>
+                            <a href="#" data-sort="folder-za"><i class="fa-solid fa-folder-tree"></i> Folders (Z-A)</a>
+                            <a href="#" data-sort="alpha-az"><i class="fa-solid fa-arrow-down-a-z"></i> Name (A-Z)</a>
+                            <a href="#" data-sort="alpha-za"><i class="fa-solid fa-arrow-down-z-a"></i> Name (Z-A)</a>
+                        </div>
+                    </div>
+
+                    <div class="dropdown" id="moreDropdownContainer">
+                        <button class="tool-btn" id="moreBtn" title="Styles, Share & Export Options">
+                            <i class="fa-solid fa-sliders"></i> <span class="btn-text">Options</span> <i class="fa-solid fa-chevron-down dropdown-arrow-subtle"></i>
+                        </button>
+                        <div class="dropdown-content dropdown-left" id="moreDropdown">
+                            <div class="dropdown-section-title">Tree Style</div>
+                            <a href="#" data-style="classic" class="dropdown-item"><i class="fa-solid fa-check style-check" id="check-classic"></i> Classic (└──)</a>
+                            <a href="#" data-style="slashed" class="dropdown-item"><i class="fa-solid fa-check style-check" id="check-slashed" style="opacity:0"></i> Slashed (/src)</a>
+                            <a href="#" data-style="plus" class="dropdown-item"><i class="fa-solid fa-check style-check" id="check-plus" style="opacity:0"></i> ASCII (+--)</a>
+                            <a href="#" data-style="minimal" class="dropdown-item"><i class="fa-solid fa-check style-check" id="check-minimal" style="opacity:0"></i> Minimal (Indent)</a>
+                            <a href="#" data-style="bulleted" class="dropdown-item"><i class="fa-solid fa-check style-check" id="check-bulleted" style="opacity:0"></i> Bulleted (•)</a>
+                            
+                            <div class="dropdown-divider"></div>
+                            <div class="dropdown-section-title">Actions</div>
+                            <a href="#" id="moreShareBtn" class="dropdown-item"><i class="fa-solid fa-share-nodes"></i> Share View & Badge</a>
+                            <a href="#" id="exportAsciiBtn" class="dropdown-item"><i class="fa-solid fa-bars-staggered"></i> Copy ASCII Tree</a>
+                            <a href="#" id="exportMarkdownBtn" class="dropdown-item"><i class="fa-brands fa-markdown"></i> Copy as Markdown</a>
+                            <a href="#" id="exportJsonBtn" class="dropdown-item"><i class="fa-solid fa-code"></i> Copy as JSON</a>
+                            <div class="dropdown-divider"></div>
+                            <a href="#" id="exportDownloadTxtBtn" class="dropdown-item"><i class="fa-solid fa-download"></i> Download .txt</a>
+                            <a href="#" id="exportDownloadJsonBtn" class="dropdown-item"><i class="fa-solid fa-file-arrow-down"></i> Download .json</a>
+                        </div>
+                    </div>
+
+                    <button id="treeToggleBtn" title="Compact/Expand All" class="tool-btn">
+                        <i class="fa-solid fa-compress"></i> <span class="btn-text">Compact</span>
+                    </button>
+
+                    <span id="treeStatsSummary" class="tree-stats-badge" style="display: none;"></span>
+                </div>
+
+                <div class="tools-right">
+                    <button id="copyAllBtn" class="tool-btn action-btn always-visible" title="Quick Copy Tree">
+                        <i class="fa-regular fa-copy"></i> <span class="btn-text">Copy Tree</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="terminal-window" tabindex="0" id="terminalWindow" aria-label="File Tree Container">
+                <div id="lineNumbers" class="line-col"></div>
+                <div id="treeContent" class="code-col"></div>
+            </div>
+
+            <div class="tree-shortcuts-bar">
+                <span class="shortcut-tip"><kbd>↑</kbd><kbd>↓</kbd> Navigate</span>
+                <span class="shortcut-tip"><kbd>→</kbd><kbd>←</kbd> Expand / Collapse</span>
+                <span class="shortcut-tip"><kbd>Enter</kbd> Details</span>
+                <span class="shortcut-tip"><kbd>c</kbd> Copy Path</span>
+                <span class="shortcut-tip"><kbd>/</kbd> Search</span>
+                <span class="shortcut-tip"><kbd>Esc</kbd> Clear</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer"><i class="fa-solid fa-heart footer-heart"></i> <b>{ <a href="https://mgks.dev" target="_blank" rel="noopener">@mgks</a> / <a href="https://github.com/mgks/githubtree" target="_blank" rel="noopener">star:GitHubTree</a> }</b></div>
+
+    <div id="shareOverlay" class="overlay">
+        <div class="overlay-content">
+            <h3>Share View</h3>
+            <div class="share-box">
+                <input type="text" id="shareInput" readonly>
+                <button id="copyShareBtn" title="Copy Link"><i class="fa-regular fa-copy"></i></button>
+            </div>
+            
+            <div class="share-badge-section">
+                <h4>Embed Structure Badge</h4>
+                <div class="badge-row">
+                    <div class="badge-item">
+                        <div class="badge-preview-container">
+                            <span>Markdown:</span>
+                            <img id="badgeMarkdownPreview" src="" alt="Badge Preview">
+                        </div>
+                        <div class="badge-code-box">
+                            <input type="text" id="badgeMarkdownInput" readonly>
+                            <button id="btnCopyBadgeMarkdown">Copy</button>
+                        </div>
+                    </div>
+                    <div class="badge-item">
+                        <div class="badge-preview-container">
+                            <span>HTML:</span>
+                            <img id="badgeHtmlPreview" src="" alt="Badge Preview">
+                        </div>
+                        <div class="badge-code-box">
+                            <input type="text" id="badgeHtmlInput" readonly>
+                            <button id="btnCopyBadgeHtml">Copy</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button id="closeOverlay" class="close-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </div>
+
+    <!-- Sleek File Actions & Preview Overlay -->
+    <div id="previewOverlay" class="overlay">
+        <div class="overlay-content preview-content">
+            <h3 id="previewTitle">File Details</h3>
+            
+            <div class="file-details-grid">
+                <div class="detail-item"><strong>Path:</strong> &nbsp;<span id="detailPath"></span></div>
+                <div class="detail-item"><strong>Size:</strong> &nbsp;<span id="detailSize"></span></div>
+                <div class="detail-item"><strong>Permissions (Mode):</strong> &nbsp;<span id="detailMode"></span></div>
+                <div class="detail-item"><strong>Git Blob SHA:</strong> &nbsp;<span id="detailSha" class="sha-text"></span></div>
+                <div class="detail-item" style="grid-column: span 2;"><strong>Last Updated:</strong> &nbsp;<span id="detailLastUpdated">Loading commit info...</span></div>
+            </div>
+
+            <div class="file-actions">
+                <a id="btnOpenGitHub" href="#" target="_blank" class="tool-btn action-btn"><i class="fa-brands fa-github"></i> Open on GitHub</a>
+                <button id="btnCopyPath" class="tool-btn"><i class="fa-regular fa-copy"></i> Copy Path</button>
+                <button id="btnTogglePreview" class="tool-btn"><i class="fa-regular fa-eye"></i> Show Content</button>
+            </div>
+
+            <div id="filePreviewContainer" class="file-preview-container" style="display: none;">
+                <div class="preview-header">
+                    <span id="previewFileLabel"></span>
+                    <button id="btnCopyPreviewContent" title="Copy Content"><i class="fa-regular fa-copy"></i> Copy</button>
+                </div>
+                <pre id="previewBody"><code></code></pre>
+            </div>
+
+            <button id="closePreview" class="close-btn" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+    </div>
+
+</body>
+</html>
