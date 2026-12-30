@@ -1,63 +1,99 @@
 [
   {
-    "repo": "nearaura/OnmyojiAutoScript",
-    "branch": "dev",
-    "language": "Python",
-    "description": "Onmyoji Auto Script - 阴阳师自动化脚本"
-  },
-  {
-    "repo": "Forsy-AI/forsy-trace-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "Open skill for capturing AI agent work as structured traces."
-  },
-  {
-    "repo": "shriddha/LEGO-Batman-Legacy-of-the-Dark-Knight",
-    "branch": "main",
-    "language": "C++",
-    "description": "LEGO Batman Legacy of the Dark Knight PC Release Date May 22 2026 Deluxe Edition Early Access Download LEGO Batman 4 PC Gameplay System Requirements 16GB RAM Gotham City Open World Trailer Joker Boss Fight Batmobile Unlocks Batman Day 2026 PC Version Steam Epic Games Store High Performance Resource"
-  },
-  {
-    "repo": "dimasarestuprasmanto/Blox-Fruits-Dragon-Update-Auto-Farm-Script-2026-Advanced",
-    "branch": "main",
-    "language": "Python",
-    "description": "All‑in‑one Blox Fruits script for Dragon Update 2026. Advanced edition comes with extra optimizations for faster farming."
-  },
-  {
-    "repo": "Eul45/omni-search",
-    "branch": "main",
-    "language": "C++",
-    "description": "High-performance Windows file indexer/search app using NTFS USN/MFT (Tauri + Rust + C++)."
-  },
-  {
-    "repo": "juntoku9/claude_immigration_attorney",
-    "branch": "main",
-    "language": "Shell",
-    "description": "Claude code environment for laywers"
-  },
-  {
-    "repo": "Yu9191/sub-store-workers",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Sub-Store 后端 Cloudflare Workers/Pages 移植版"
-  },
-  {
-    "repo": "santifer/career-ops",
+    "repo": "okf-memory/okf-agent-memory",
     "branch": "main",
     "language": "Go",
-    "description": "AI-powered job search system built on Claude Code. 14 skill modes, Go dashboard, PDF generation, batch processing."
+    "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.2 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go."
   },
   {
-    "repo": "nv-tlabs/kimodo",
+    "repo": "bhope/hedge",
+    "branch": "main",
+    "language": "Go",
+    "description": "Adaptive hedged requests for Go. Cut your p99 latency with zero configuration. Based on Google's The Tail at Scale paper."
+  },
+  {
+    "repo": "kennethkhoocy/lit-review-orchestrator",
     "branch": "main",
     "language": "Python",
+    "description": "Document-driven literature-review pipeline with an anti-hallucination verification stage (confirm-or-drop against OpenAlex/Crossref/Semantic Scholar)."
+  },
+  {
+    "repo": "v2fly/v2ray-core",
+    "branch": "master",
+    "language": "Go",
+    "description": "A platform for building proxies to bypass network restrictions."
+  },
+  {
+    "repo": "triangkas/DBD-AutoGrind-Trainer-2026-Ultra",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer Ultra edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "mirarr-app/network-checker",
+    "branch": "main",
+    "language": "Dart",
     "description": ""
   },
   {
-    "repo": "Anuken/Mindustry",
-    "branch": "master",
-    "language": "Java",
-    "description": "The automation tower defense RTS"
+    "repo": "kubernetes/ingress-nginx",
+    "branch": "main",
+    "language": "Go",
+    "description": "Ingress NGINX Controller for Kubernetes"
+  },
+  {
+    "repo": "streamlit/streamlit",
+    "branch": "develop",
+    "language": "Python",
+    "description": "Streamlit — A faster way to build and share data apps."
+  },
+  {
+    "repo": "goharbor/community",
+    "branch": "main",
+    "language": "Other",
+    "description": "Harbor community-related material"
+  },
+  {
+    "repo": "bokeh/bokeh",
+    "branch": "branch-3.4",
+    "language": "TypeScript",
+    "description": "Interactive Data Visualization in the browser, from  Python"
+  },
+  {
+    "repo": "TanStack/query",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query."
+  },
+  {
+    "repo": "mark9-droid/TomodachiPC",
+    "branch": "main",
+    "language": "C++",
+    "description": "Tomodachi Life Living The Dream PC: Ultimate Mii manager and life simulator. Virtual island community, custom apartment editor, food preferences database, gift system. Mii personality maker, character interaction logs, voice synthesizer, QR code gallery, daily events tracker, dream collection, island news."
+  },
+  {
+    "repo": "jsdom/jsdom",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "A JavaScript implementation of various web standards, for use with Node.js"
+  },
+  {
+    "repo": "johndev-robo/Color_Picker_with_Palette_Builder",
+    "branch": "main",
+    "language": "Python",
+    "description": "Pick colors from anywhere on screen, get Hex, RGB, HSL, and CMYK values. Build, save, and export color palettes for design projects."
+  },
+  {
+    "repo": "Satomoit/LCE-Emerald-Launcher",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "lce emerald launcher minecraft legacy console edition pc download custom skins mods tauri neolegacy revelations 360 revived multiplayer windows 11"
+  },
+  {
+    "repo": "gorilla/mux",
+    "branch": "main",
+    "language": "Go",
+    "description": "Package gorilla/mux is a powerful HTTP router and URL matcher for building Go web servers with 🦍"
   },
   {
     "repo": "DietrichGebert/ponytail",
@@ -66,81 +102,45 @@
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
   },
   {
-    "repo": "amadeusprotocol/polymarket-trading-bot",
+    "repo": "Nick-Baumann/Gobby",
     "branch": "main",
     "language": "TypeScript",
-    "description": ""
+    "description": "GRRRBLEHHH!"
   },
   {
-    "repo": "ckpxgfnksd-max/uap-release-analyzer",
-    "branch": "main",
-    "language": "Python",
-    "description": "A Claude skill for analyzing tranches of declassified UAP/UFO documents (war.gov PURSUE, FBI Vault, NARA, AARO). Inventory + text extraction + entity surfacing + standardized 11-section REPORT.md."
-  },
-  {
-    "repo": "fuma-nama/fumadocs",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "The beautiful & flexible React.js docs framework."
-  },
-  {
-    "repo": "tachikomared/character-animation-creator-skill",
-    "branch": "main",
-    "language": "Python",
-    "description": "Character Animation Creator Skill for Codex and GPT Web Agent — generates game-ready animations and sprites from reference images or text prompts"
-  },
-  {
-    "repo": "ehang-io/nps",
+    "repo": "aframevr/aframe",
     "branch": "master",
-    "language": "Go",
-    "description": "一款轻量级、高性能、功能强大的内网穿透代理服务器。支持tcp、udp、socks5、http等几乎所有流量转发，可用来访问内网网站、本地支付接口调试、ssh访问、远程桌面，内网dns解析、内网socks5代理等等……，并带有功能强大的web管理端。a lightweight, high-performance, powerful intranet penetration proxy server, with a powerful web management terminal."
-  },
-  {
-    "repo": "Danilaa1/slot-text",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Dependency-free text roll animation for vanilla JS, React, and Vue."
-  },
-  {
-    "repo": "HTX-Trading-ToolKit/HTX-human-elite-copy-trading-bot",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot HTX Human Elite Copy Trading Bot"
-  },
-  {
-    "repo": "grpc/grpc-java",
-    "branch": "master",
-    "language": "Java",
-    "description": "The Java gRPC implementation. HTTP/2 based RPC"
-  },
-  {
-    "repo": "nats-io/nats.go",
-    "branch": "main",
-    "language": "Go",
-    "description": "Golang client for NATS, the cloud native messaging system."
-  },
-  {
-    "repo": "The-Vibe-Company/claude-code-controller",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "Programmatic TypeScript API to pilot Claude Code agents via the internal teams/inbox/tasks filesystem protocol"
-  },
-  {
-    "repo": "six2dez/burp-ai-agent",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "Burp Suite extension that adds built-in MCP tooling, AI-assisted analysis, privacy controls, passive and active scanning and more"
-  },
-  {
-    "repo": "cherepavel/VPN-Detector",
-    "branch": "main",
-    "language": "Kotlin",
-    "description": "Android app for detecting VPN usage and network tunneling signals."
-  },
-  {
-    "repo": "mrdoob/three-quake",
-    "branch": "main",
     "language": "JavaScript",
-    "description": "A port of Quake (1996) to Three.js."
+    "description": ":a: Web framework for building virtual reality experiences."
+  },
+  {
+    "repo": "apache/superset",
+    "branch": "master",
+    "language": "TypeScript",
+    "description": "Apache Superset is a Data Visualization and Data Exploration Platform"
+  },
+  {
+    "repo": "suborbital/sat",
+    "branch": "main",
+    "language": "Go",
+    "description": "Tiny & fast WebAssembly edge compute server"
+  },
+  {
+    "repo": "Nightmare-Eclipse/GreenPlasma",
+    "branch": "main",
+    "language": "C++",
+    "description": "GreenPlasma Windows CTFMON Arbitrary Section Creation Elevation of Privileges Vulnerability"
+  },
+  {
+    "repo": "ashleymills/Reachability.swift",
+    "branch": "master",
+    "language": "Swift",
+    "description": "Replacement for Apple's Reachability re-written in Swift with closures"
+  },
+  {
+    "repo": "aresyn/codex-control-plane-mcp",
+    "branch": "main",
+    "language": "Python",
+    "description": "Durable MCP control plane for long-running Codex Desktop tasks"
   }
 ]
