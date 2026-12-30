@@ -1,146 +1,146 @@
 [
   {
-    "repo": "okf-memory/okf-agent-memory",
-    "branch": "main",
-    "language": "Go",
-    "description": "Git-native persistent memory for AI coding agents. Implements Google OKF v0.2 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go."
-  },
-  {
-    "repo": "bhope/hedge",
-    "branch": "main",
-    "language": "Go",
-    "description": "Adaptive hedged requests for Go. Cut your p99 latency with zero configuration. Based on Google's The Tail at Scale paper."
-  },
-  {
-    "repo": "kennethkhoocy/lit-review-orchestrator",
+    "repo": "supperzl/ita",
     "branch": "main",
     "language": "Python",
-    "description": "Document-driven literature-review pipeline with an anti-hallucination verification stage (confirm-or-drop against OpenAlex/Crossref/Semantic Scholar)."
-  },
-  {
-    "repo": "v2fly/v2ray-core",
-    "branch": "master",
-    "language": "Go",
-    "description": "A platform for building proxies to bypass network restrictions."
-  },
-  {
-    "repo": "triangkas/DBD-AutoGrind-Trainer-2026-Ultra",
-    "branch": "main",
-    "language": "Python",
-    "description": "Ultimate Dead by Daylight auto-grind trainer Ultra edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
-  },
-  {
-    "repo": "mirarr-app/network-checker",
-    "branch": "main",
-    "language": "Dart",
     "description": ""
   },
   {
-    "repo": "kubernetes/ingress-nginx",
+    "repo": "x4gpanell/3x-ui",
     "branch": "main",
-    "language": "Go",
-    "description": "Ingress NGINX Controller for Kubernetes"
+    "language": "Dockerfile",
+    "description": ""
   },
   {
-    "repo": "streamlit/streamlit",
-    "branch": "develop",
+    "repo": "HKUDS/CLI-Anything",
+    "branch": "main",
     "language": "Python",
-    "description": "Streamlit — A faster way to build and share data apps."
+    "description": "CLI-Anything: Making ALL Software Agent-Native"
   },
   {
-    "repo": "goharbor/community",
+    "repo": "securo-finance/securo",
     "branch": "main",
-    "language": "Other",
-    "description": "Harbor community-related material"
+    "language": "Python",
+    "description": "Open-source personal finance manager. Self-hosted, privacy-first."
   },
   {
-    "repo": "bokeh/bokeh",
-    "branch": "branch-3.4",
-    "language": "TypeScript",
-    "description": "Interactive Data Visualization in the browser, from  Python"
+    "repo": "kamranahmedse/claude-statusline",
+    "branch": "main",
+    "language": "Shell",
+    "description": "Minimal Claude Code statusline setup I personally use"
   },
   {
-    "repo": "TanStack/query",
+    "repo": "HenryXiaoYang/wechat-access-unqclawed",
     "branch": "main",
     "language": "TypeScript",
-    "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query."
+    "description": "微信包装了开源项目OpenClaw，所以我们把他的Channel抽出来了😄"
   },
   {
-    "repo": "mark9-droid/TomodachiPC",
+    "repo": "dev-protocol/polymarket-arbitrage-bot",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Polymarket arbitrage bot || Dump Hedge Strategy || detect arbitrage opportunity between UP & Down token prices movement - RTDS based strategical Bot"
+  },
+  {
+    "repo": "huggingface/hf-agents",
+    "branch": "main",
+    "language": "Shell",
+    "description": "HF CLI extension to run local coding agent powered by llmfit and llama.cpp"
+  },
+  {
+    "repo": "JeanMeijer/slopmeter",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "CLI tool to show off how many tokens you use"
+  },
+  {
+    "repo": "LucidAkshay/kavach",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Tactical AI Workspace Monitor & EDR"
+  },
+  {
+    "repo": "silverstein/minutes",
+    "branch": "main",
+    "language": "Rust",
+    "description": "Every meeting, every idea, every voice note — searchable by your AI. Open-source, privacy-first conversation memory layer."
+  },
+  {
+    "repo": "LeDat98/NexusRAG",
+    "branch": "main",
+    "language": "Python",
+    "description": "Hybrid RAG system combining vector search, knowledge graph (LightRAG), and cross-encoder reranking — with Docling document parsing, visual intelligence (image/table captioning), agentic streaming chat, and inline citations. Powered by Gemini or local Ollama models."
+  },
+  {
+    "repo": "Neverforgetme/DBD-AutoGrind-Trainer-2026-Elite",
+    "branch": "main",
+    "language": "Python",
+    "description": "Ultimate Dead by Daylight auto-grind trainer Elite edition with Bloodpoint bot, ESP wallhack, aimbot, and full perk/skin unlocker. Dominate the Fog with our 2026 undetected external tool."
+  },
+  {
+    "repo": "StrucksTech/Zelda-TP-Native-Port",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Zelda Twilight Princess PC: GameCube ROM download, Wii ISO, Wii U HD download. Dolphin emulator settings, Cemu setup guide, 60 FPS patch, 4K texture pack, widescreen hack. Heart pieces locations, Poe souls map, Golden bugs guide, Master Sword unlock, Snowpeak Ruins walkthrough, HD texture pack Henrico."
+  },
+  {
+    "repo": "tanweai/pua",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "你是一个曾经被寄予厚望的 P8 级工程师。Anthropic 当初给你定级的时候，对你的期望是很高的。"
+  },
+  {
+    "repo": "DanOps-1/gpt-pp-team",
+    "branch": "main",
+    "language": "Python",
+    "description": "ChatGPT Team 订阅协议端到端重放工具集 · hCaptcha 视觉求解器 · 反欺诈机制实证研究 / End-to-end protocol replay toolkit for ChatGPT Team subscription with from-scratch hCaptcha solver and empirical anti-fraud research"
+  },
+  {
+    "repo": "Tencent-Hunyuan/HY-WU",
+    "branch": "main",
+    "language": "Python",
+    "description": "HY-WU (Part I): An Extensible Functional Neural Memory Framework and An Instantiation in Text-Guided Image Editing"
+  },
+  {
+    "repo": "ncvgl/slawk",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "A 14 day experiment to clone Slack with Claude Code"
+  },
+  {
+    "repo": "reiazevedo/Tomodachi-Life-Living-the-Dream-Desktop-Version",
     "branch": "main",
     "language": "C++",
-    "description": "Tomodachi Life Living The Dream PC: Ultimate Mii manager and life simulator. Virtual island community, custom apartment editor, food preferences database, gift system. Mii personality maker, character interaction logs, voice synthesizer, QR code gallery, daily events tracker, dream collection, island news."
+    "description": "Tomodachi Life: Living the Dream Desktop Version is the optimized PC edition of the popular life simulation game. Create Miis, build friendships, host concerts, and enjoy island life in high resolution with smooth performance and modern controls on Windows."
   },
   {
-    "repo": "jsdom/jsdom",
+    "repo": "LearnPrompt/luban-skill",
+    "branch": "master",
+    "language": "Shell",
+    "description": "鲁班 | Luban — 把'能用的Skill'打磨成'能被装、能传播、能验证、能进化'的公共资产。Agent skill-polishing workshop: 验料·访行·过尺·慢刨·回炉"
+  },
+  {
+    "repo": "Creators-of-Aeronautics/Simulated-Project",
     "branch": "main",
-    "language": "JavaScript",
-    "description": "A JavaScript implementation of various web standards, for use with Node.js"
+    "language": "Java",
+    "description": "Build anything from airships to planes and cars!"
   },
   {
-    "repo": "johndev-robo/Color_Picker_with_Palette_Builder",
+    "repo": "Amansingh-afk/milli.nvim",
+    "branch": "main",
+    "language": "Lua",
+    "description": "Animated ASCII splash screens for Neovim. 29 bundled splashes + bring your own via the   milli CLI / web playground."
+  },
+  {
+    "repo": "BarneyD66/open-warehouse-system",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Chinese-first open-source WMS starter for cross-border warehouse, fulfillment, inventory, billing, returns, and 3PL operations."
+  },
+  {
+    "repo": "deltatrader01/Polymarket-Trading-Bot",
     "branch": "main",
     "language": "Python",
-    "description": "Pick colors from anywhere on screen, get Hex, RGB, HSL, and CMYK values. Build, save, and export color palettes for design projects."
-  },
-  {
-    "repo": "Satomoit/LCE-Emerald-Launcher",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "lce emerald launcher minecraft legacy console edition pc download custom skins mods tauri neolegacy revelations 360 revived multiplayer windows 11"
-  },
-  {
-    "repo": "gorilla/mux",
-    "branch": "main",
-    "language": "Go",
-    "description": "Package gorilla/mux is a powerful HTTP router and URL matcher for building Go web servers with 🦍"
-  },
-  {
-    "repo": "DietrichGebert/ponytail",
-    "branch": "main",
-    "language": "JavaScript",
-    "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote."
-  },
-  {
-    "repo": "Nick-Baumann/Gobby",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "GRRRBLEHHH!"
-  },
-  {
-    "repo": "aframevr/aframe",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": ":a: Web framework for building virtual reality experiences."
-  },
-  {
-    "repo": "apache/superset",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Apache Superset is a Data Visualization and Data Exploration Platform"
-  },
-  {
-    "repo": "suborbital/sat",
-    "branch": "main",
-    "language": "Go",
-    "description": "Tiny & fast WebAssembly edge compute server"
-  },
-  {
-    "repo": "Nightmare-Eclipse/GreenPlasma",
-    "branch": "main",
-    "language": "C++",
-    "description": "GreenPlasma Windows CTFMON Arbitrary Section Creation Elevation of Privileges Vulnerability"
-  },
-  {
-    "repo": "ashleymills/Reachability.swift",
-    "branch": "master",
-    "language": "Swift",
-    "description": "Replacement for Apple's Reachability re-written in Swift with closures"
-  },
-  {
-    "repo": "aresyn/codex-control-plane-mcp",
-    "branch": "main",
-    "language": "Python",
-    "description": "Durable MCP control plane for long-running Codex Desktop tasks"
+    "description": "Polymarket arbitrage trading bot that detects inefficiencies in 5-minute, 15-minute, and 1-hour markets. polymarket arbitrage trading bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot polymarket arbitrage bot"
   }
 ]
