@@ -1,75 +1,69 @@
 [
   {
-    "repo": "TunaaaAaaaa/miniEvoAgent",
-    "branch": "main",
-    "language": "Python",
-    "description": "A simple, feasible repository to reproduce and learn self-evolving/recursive self-improvement agent."
-  },
-  {
-    "repo": "Tencent-Hunyuan/HY-SOAR",
-    "branch": "main",
-    "language": "Python",
-    "description": "HY-SOAR:Self-Correction for Optimal Alignment and Refinement in Diffusion Models"
-  },
-  {
-    "repo": "tompftampffern/polyseed-monero",
-    "branch": "main",
-    "language": "C",
-    "description": "Polyseed Monero"
-  },
-  {
-    "repo": "FFmpeg/FFmpeg",
-    "branch": "master",
-    "language": "C",
-    "description": "Mirror of https://git.ffmpeg.org/ffmpeg.git"
-  },
-  {
-    "repo": "userland-run/nano",
+    "repo": "springvoiceswell/semrush-ai-tool",
     "branch": "main",
     "language": "JavaScript",
-    "description": "nano — Run real Node.js and other statically linked Linux binaries directly in the browser via a tiny RISC-V user-mode Linux interpreter compiled to WebAssembly. No containers. No servers. Pure client-side execution."
+    "description": "Semrush SEO AI-powered analysis tool MCP server & CLI for keyword research, domain analytics, backlink analysis"
   },
   {
-    "repo": "uedk9p/sora2-watermark-remover",
+    "repo": "abi/screenshot-to-code",
     "branch": "main",
     "language": "Python",
-    "description": "sora2 watermark remover"
+    "description": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)"
   },
   {
-    "repo": "liuxiaopai-ai/ralph-desktop",
+    "repo": "PyCQA/isort",
     "branch": "main",
-    "language": "Rust",
-    "description": "Ralph Desktop -  Start vague. Ralph Loop until perfect.  A visual controller for AI coding agents that helps you brainstorm requirements and execute tasks through persistent iteration."
-  },
-  {
-    "repo": "Solido/awesome-flutter",
-    "branch": "master",
-    "language": "Dart",
-    "description": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more."
-  },
-  {
-    "repo": "iliazintchenko/agent-sat",
-    "branch": "master",
     "language": "Python",
-    "description": "Agent learns to become the worlds top expert on SAT"
+    "description": "A Python utility / library to sort imports."
   },
   {
-    "repo": "fastai/fastbook",
-    "branch": "master",
-    "language": "Jupyter Notebook",
-    "description": "The fastai book, published as Jupyter Notebooks"
-  },
-  {
-    "repo": "googleworkspace/cli",
+    "repo": "babel/babel-preset-env",
     "branch": "main",
-    "language": "Rust",
-    "description": "Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admin, and more. Dynamically built from Google Discovery Service. Includes AI agent skills."
+    "language": "JavaScript",
+    "description": "PSA: this repo has been moved into babel/babel -->"
   },
   {
-    "repo": "mikewang817/MacBar",
+    "repo": "twwch/AIComicBuilder",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "AI-powered animated comic generator — transform scripts into fully animated videos with AI-driven character design,    storyboarding, and video synthesis."
+  },
+  {
+    "repo": "LineageOS/android",
+    "branch": "lineage-21.0",
+    "language": "Other",
+    "description": "Placeholder repository for LineageOS"
+  },
+  {
+    "repo": "THU-SI/Spatial-TTT",
+    "branch": "main",
+    "language": "Python",
+    "description": "Official Implementation of Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training"
+  },
+  {
+    "repo": "ryanmcdermott/clean-code-javascript",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Clean Code concepts adapted for JavaScript"
+  },
+  {
+    "repo": "ogham/exa",
     "branch": "master",
-    "language": "Swift",
-    "description": "A lightweight macOS menu bar clipboard manager with OCR, file support, and global hotkey"
+    "language": "Rust",
+    "description": "A modern replacement for ‘ls’."
+  },
+  {
+    "repo": "FiloSottile/age",
+    "branch": "main",
+    "language": "Go",
+    "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability."
+  },
+  {
+    "repo": "JubaKitiashvili/expo-pretext",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Predict React Native text heights before rendering. Native TextKit/TextPaint measurement + ~0.0002ms JS layout. FlashList, streaming AI chat, typewriter, pinch-to-zoom, obstacle reflow, Dynamic Type, Expo Web. 386 tests. MIT."
   },
   {
     "repo": "libressl/portable",
@@ -78,69 +72,75 @@
     "description": "LibreSSL Portable itself. This includes the build scaffold and compatibility layer that builds portable LibreSSL from the OpenBSD source code. Pull requests or patches sent to tech@openbsd.org are welcome."
   },
   {
-    "repo": "reinesana/Doomscroll-Skyrim-Edition",
-    "branch": "main",
-    "language": "Python",
-    "description": "A CV productivity tool that plays the Skeleton Shield meme whenever you doomscroll or lose focus."
-  },
-  {
-    "repo": "paperclipai/paperclip",
-    "branch": "master",
-    "language": "TypeScript",
-    "description": "Open-source orchestration for zero-human companies"
-  },
-  {
-    "repo": "ForrestKnight/open-source-cs",
-    "branch": "master",
-    "language": "Other",
-    "description": "Video discussing this curriculum:"
-  },
-  {
-    "repo": "samanalalokaya/polymarket-copy-trading-bot",
-    "branch": "master",
-    "language": "JavaScript",
-    "description": "Copies trades from a target Polymarket wallet to your own. Watches the target via REST or WebSocket, then places matching orders (scaled by a multiplier) using the Polymarket CLOB. CLUE: polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading bot polymarket copy trading"
-  },
-  {
-    "repo": "viplismism/rlm-cli",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "CLI for Recursive Language Models (arXiv:2512.24601)"
-  },
-  {
-    "repo": "vercel-labs/openreview",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "An open-source, self-hosted AI code review bot powered by Vercel."
-  },
-  {
-    "repo": "antfu/ghfs",
-    "branch": "main",
-    "language": "TypeScript",
-    "description": "GitHub issues/PRs as filesystem, for offline view and operations in batch. Designed for human and agents."
-  },
-  {
-    "repo": "LeDat98/NexusRAG",
-    "branch": "main",
-    "language": "Python",
-    "description": "Hybrid RAG system combining vector search, knowledge graph (LightRAG), and cross-encoder reranking — with Docling document parsing, visual intelligence (image/table captioning), agentic streaming chat, and inline citations. Powered by Gemini or local Ollama models."
-  },
-  {
-    "repo": "mosaxiv/picoclaw",
+    "repo": "verssache/chatgpt-creator",
     "branch": "main",
     "language": "Go",
-    "description": "Lightweight Personal AI Assistant (Single Binary, Simple Setup)"
+    "description": "A high-performance Go bot for automated bulk ChatGPT account creation, featuring TLS fingerprint spoofing and auto email OTP verification."
   },
   {
-    "repo": "andforce/Andclaw",
+    "repo": "nanostores/nanostores",
     "branch": "main",
-    "language": "Java",
-    "description": "无需ROOT，无需连电脑，像Openclaw控制电脑一样，让Andclaw控制你的安卓手机"
+    "language": "TypeScript",
+    "description": "A tiny (286 bytes) state manager for React/RN/Preact/Vue/Svelte with many atomic tree-shakable stores"
   },
   {
-    "repo": "drivelineresearch/autoresearch-claude-code",
-    "branch": "master",
+    "repo": "0xKarl-dev/claw-codes",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Fastest repo on my GitHub to hit 50⭐ in under 2 hours. Building tools that get real things done. Now rewriting in Rust."
+  },
+  {
+    "repo": "ccbkkb/MicroWARP",
+    "branch": "main",
+    "language": "Shell",
+    "description": "🚀 An 800KB RAM ultra-lightweight Cloudflare WARP SOCKS5 proxy in Docker. 仅需 800KB 内存的纯内核态 Cloudflare WARP 代理 - Docker"
+  },
+  {
+    "repo": "pixel-point/media-downloader",
+    "branch": "main",
+    "language": "Swift",
+    "description": "Beautiful native macOS video downloader. Download and trim in one app."
+  },
+  {
+    "repo": "Windy3f3f3f3f/claude-code-from-scratch",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Build your own coding agent from scratch in ~1300 lines of TypeScript. / 从零构建你自己的 Claude Code，~1300 行代码，分步教程"
+  },
+  {
+    "repo": "lerna/lerna",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository."
+  },
+  {
+    "repo": "Pluviobyte/video-production-skills",
+    "branch": "main",
     "language": "Python",
-    "description": "Autonomous experiment loop skill for Claude Code — port of pi-autoresearch"
+    "description": "Reusable AI video production skills library for creation, recreation, motion design, openers, and QA."
+  },
+  {
+    "repo": "b-nnett/codex-plusplus",
+    "branch": "main",
+    "language": "TypeScript",
+    "description": "Codex++ tweak system for the Codex desktop app"
+  },
+  {
+    "repo": "NotASithLord/peerd",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "The first AI agent harness native to the browser. A Chrome/Firefox extension that runs the agent loop in your browser — drives your tabs, spins up sandboxed compute (JS notebooks, WASM Linux VMs, client-side apps), and shares what it builds peer-to-peer. BYOK · no backend · no telemetry."
+  },
+  {
+    "repo": "ZhangHanDong/harness-engineering-from-cc-to-ai-coding",
+    "branch": "main",
+    "language": "JavaScript",
+    "description": "Harness Engineering From Claude Code source code to AI Coding"
+  },
+  {
+    "repo": "joewongjc/type4me",
+    "branch": "main",
+    "language": "Swift",
+    "description": "MacOS语音输入工具，实时识别、大模型文本优化、全本地存储"
   }
 ]
